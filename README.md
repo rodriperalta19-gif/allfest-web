@@ -24,7 +24,7 @@ data/reviews.json    Reseñas en desarrollo local (se crea/actualiza solo)
 public/              index.html, app.js, styles.css (generado), images/
 src/app.css          Tailwind + estilos de efectos (fuente de public/styles.css)
 tailwind.config.js   Tokens del diseño (colores, tipografías, espacios)
-server.js            Servidor local: estáticos + /api sin dependencias
+scripts/dev-server.mjs  Servidor local: estáticos + /api sin dependencias (fuera de la raíz para que Vercel no lo detecte como app de servidor)
 vercel.json          Build, carpeta de salida y headers de seguridad
 ```
 

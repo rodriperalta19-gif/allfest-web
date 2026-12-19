@@ -1,20 +1,22 @@
 // Servidor local de desarrollo: archivos estáticos de /public + funciones de /api.
-// En producción este trabajo lo hace Vercel (ver vercel.json).
+// Vive en scripts/ a propósito: si está en la raíz, Vercel lo detecta como app
+// de servidor y manda todo el tráfico a esa función en producción (ver vercel.json).
+// En producción este trabajo lo hace Vercel.
 import http from 'node:http';
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const PUBLIC_DIR = path.join(__dirname, 'public');
+const PUBLIC_DIR = path.join(__dirname, '..', 'public');
 const HOST = '127.0.0.1';
 const PORT = Number(process.env.PORT) || 3000;
 
 const API_ROUTES = {
-  '/api/health': './api/health.js',
-  '/api/products': './api/products.js',
-  '/api/reviews': './api/reviews.js',
-  '/api/status': './api/status.js',
+  '/api/health': '../api/health.js',
+  '/api/products': '../api/products.js',
+  '/api/reviews': '../api/reviews.js',
+  '/api/status': '../api/status.js',
 };
 
 const MIME = {
