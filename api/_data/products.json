@@ -1,0 +1,763 @@
+{
+  "updatedAt": "2026-12-19T01:49:22.390Z",
+  "storeUrl": "https://almaorders.com.ar/tienda/allfest",
+  "categories": [
+    {
+      "id": "all",
+      "label": "Todos"
+    },
+    {
+      "id": "promos",
+      "label": "Promos"
+    },
+    {
+      "id": "burgers",
+      "label": "Hamburguesas"
+    },
+    {
+      "id": "panchos",
+      "label": "Superpanchos"
+    },
+    {
+      "id": "snacks",
+      "label": "Snacks y Pizzetas"
+    },
+    {
+      "id": "aderezos",
+      "label": "Aderezos"
+    }
+  ],
+  "products": [
+    {
+      "id": "8618805e-900b-4f20-892e-04bd51b5145b",
+      "slug": "promo-36-superpanchos",
+      "name": "Promo 36 Superpanchos",
+      "description": "36 superpanchos con pan artesanal + 1 aderezo de 250 g a elección.",
+      "price": 39900,
+      "originalPrice": 44900,
+      "discount": 11,
+      "category": "panchos",
+      "categoryLabel": "Panchos",
+      "categories": [
+        "promos",
+        "panchos"
+      ],
+      "image": "/images/products/promo-36-superpanchos.webp",
+      "featured": true,
+      "offer": true,
+      "inStock": true
+    },
+    {
+      "id": "5775359e-58cb-4a20-a542-1c1d3fb5d168",
+      "slug": "combo-x20-hamburguesas",
+      "name": "Combo x20 Hamburguesas",
+      "description": "20 hamburguesas de 80 g, 20 panes artesanales y 1 aderezo de 250 g.",
+      "price": 32000,
+      "originalPrice": 36500,
+      "discount": 12,
+      "category": "burgers",
+      "categoryLabel": "Burger",
+      "categories": [
+        "promos",
+        "burgers"
+      ],
+      "image": "/images/products/combo-x20-hamburguesas.webp",
+      "featured": true,
+      "offer": false,
+      "inStock": true
+    },
+    {
+      "id": "8779899d-56f5-4eef-be16-28a0b85ff72d",
+      "slug": "combo-x12-superpanchos-papas",
+      "name": "Combo x12 Superpanchos + Papas",
+      "description": "12 superpanchos con pan artesanal, aderezo 250 g y 700 g de papas prefritas.",
+      "price": 20500,
+      "originalPrice": 23500,
+      "discount": 13,
+      "category": "panchos",
+      "categoryLabel": "Panchos",
+      "categories": [
+        "promos",
+        "panchos"
+      ],
+      "image": "/images/products/combo-x12-superpanchos-papas.webp",
+      "featured": true,
+      "offer": false,
+      "inStock": true
+    },
+    {
+      "id": "9b4bcdbb-b5d4-42e1-8241-23d051c3d223",
+      "slug": "papas-fritas-rikitos-x-1-kg",
+      "name": "Papas Fritas Rikitos x 1 kg",
+      "description": "Papas acanaladas súper crocantes en bolsa de 1 kg para picadas y eventos.",
+      "price": 13300,
+      "originalPrice": 15500,
+      "discount": 14,
+      "category": "snacks",
+      "categoryLabel": "Snacks Salados",
+      "categories": [
+        "snacks"
+      ],
+      "image": "/images/products/papas-fritas-rikitos-x-1-kg.webp",
+      "featured": true,
+      "offer": false,
+      "inStock": true
+    },
+    {
+      "id": "468ec41f-defb-4003-9d7c-7276f2c75a3d",
+      "slug": "combo-x12-burgers-gigantes",
+      "name": "Combo x12 Burgers Gigantes",
+      "description": "12 hamburguesas gigantes con 12 panes maxi artesanales y 1 aderezo de 250 g.",
+      "price": 26300,
+      "originalPrice": null,
+      "discount": null,
+      "category": "burgers",
+      "categoryLabel": "Burger",
+      "categories": [
+        "promos",
+        "burgers"
+      ],
+      "image": "/images/products/combo-x12-burgers-gigantes.webp",
+      "featured": true,
+      "offer": false,
+      "inStock": true
+    },
+    {
+      "id": "7f35db4b-989f-4732-a406-2263d4341248",
+      "slug": "promo-12-superpanchos",
+      "name": "Promo 12 Superpanchos",
+      "description": "12 superpanchos con pan artesanal propio y 1 aderezo de 250 g a elección.",
+      "price": 15000,
+      "originalPrice": null,
+      "discount": null,
+      "category": "panchos",
+      "categoryLabel": "Panchos",
+      "categories": [
+        "promos",
+        "panchos"
+      ],
+      "image": "/images/products/promo-12-superpanchos.webp",
+      "featured": true,
+      "offer": false,
+      "inStock": true
+    },
+    {
+      "id": "2a6e463c-d69c-4872-8711-155884654fd9",
+      "slug": "combo-x12-pizzetas-caseras",
+      "name": "Combo x12 Pizzetas Caseras",
+      "description": "12 pizzetas caseras de 13 cm listas para hornear y compartir en casa.",
+      "price": 4800,
+      "originalPrice": null,
+      "discount": null,
+      "category": "snacks",
+      "categoryLabel": "Pizzas",
+      "categories": [
+        "promos",
+        "snacks"
+      ],
+      "image": "/images/products/combo-x12-pizzetas-caseras.webp",
+      "featured": true,
+      "offer": false,
+      "inStock": true
+    },
+    {
+      "id": "76688953-d589-45b1-95c0-a44367c5f744",
+      "slug": "nuggets-x-1-5-kg",
+      "name": "Nuggets x 1,5 kg",
+      "description": "Paquete familiar de 1,5 kg de nuggets crocantes, además de chizitos y cheddar.",
+      "price": 12000,
+      "originalPrice": null,
+      "discount": null,
+      "category": "snacks",
+      "categoryLabel": "Hamburguesas, Medallones y Rebozados",
+      "categories": [
+        "snacks"
+      ],
+      "image": "/images/products/nuggets-x-1-5-kg.webp",
+      "featured": true,
+      "offer": false,
+      "inStock": true
+    },
+    {
+      "id": "e95074c3-834e-45ce-b8cc-01e7dcb1058a",
+      "slug": "mayonesa-con-aceitunas-benidorm-x-500-g",
+      "name": "Mayonesa con Aceitunas Benidorm x 500 g",
+      "description": "Mayonesa saborizada con aceitunas marca Benidorm en envase de 500 g con tapa dosificadora. Perfecta para sándwiches, panchos y picadas.",
+      "price": 4500,
+      "originalPrice": null,
+      "discount": null,
+      "category": "aderezos",
+      "categoryLabel": "Aceites, Vinagres y Aderezos",
+      "categories": [
+        "aderezos"
+      ],
+      "image": "/images/products/mayonesa-con-aceitunas-benidorm-x-500-g.webp",
+      "featured": false,
+      "offer": false,
+      "inStock": true
+    },
+    {
+      "id": "9035c7d8-d8ac-4ce8-9a22-0fc6f9a8ed92",
+      "slug": "salsa-barbacoa-benidorm-x-500-g",
+      "name": "Salsa Barbacoa Benidorm x 500 g",
+      "description": "Salsa barbacoa ahumada y sabrosa marca Benidorm en envase con pico dosificador de 500 g. Ideal para carnes, hamburguesas y picadas.",
+      "price": 4500,
+      "originalPrice": null,
+      "discount": null,
+      "category": "aderezos",
+      "categoryLabel": "Aceites, Vinagres y Aderezos",
+      "categories": [
+        "aderezos"
+      ],
+      "image": "/images/products/salsa-barbacoa-benidorm-x-500-g.webp",
+      "featured": false,
+      "offer": false,
+      "inStock": true
+    },
+    {
+      "id": "f7db2c9e-76ec-488e-97c6-24f8c7f76c3c",
+      "slug": "ketchup-danica-x-475-g",
+      "name": "Ketchup Dánica x 475 g",
+      "description": "Aderezo ketchup elaborado con tomates de la huerta marca Dánica en envase doy pack familiar de 475 g.",
+      "price": 3700,
+      "originalPrice": null,
+      "discount": null,
+      "category": "aderezos",
+      "categoryLabel": "Aceites, Vinagres y Aderezos",
+      "categories": [
+        "aderezos"
+      ],
+      "image": "/images/products/ketchup-danica-x-475-g.webp",
+      "featured": false,
+      "offer": false,
+      "inStock": true
+    },
+    {
+      "id": "5a50ec28-f816-422f-9ee1-330a03142326",
+      "slug": "papas-prefritas-swift-x-700-g",
+      "name": "Papas Prefritas Swift x 700 g",
+      "description": "Disfrutá unas papas prefritas Swift, ideales para acompañar tus comidas o preparar una guarnición rica y práctica en pocos minutos. Presentación…",
+      "price": 6000,
+      "originalPrice": null,
+      "discount": null,
+      "category": "snacks",
+      "categoryLabel": "Papas",
+      "categories": [
+        "snacks"
+      ],
+      "image": "/images/products/papas-prefritas-swift-x-700-g.webp",
+      "featured": false,
+      "offer": false,
+      "inStock": true
+    },
+    {
+      "id": "a3a218b3-fe3a-4118-8467-33561ea0150b",
+      "slug": "ketchup-danica-x-250-g",
+      "name": "Ketchup Dánica x 250 g",
+      "description": "Aderezo ketchup elaborado con tomates de la huerta marca Dánica en práctico envase doy pack.",
+      "price": 1900,
+      "originalPrice": null,
+      "discount": null,
+      "category": "aderezos",
+      "categoryLabel": "Aceites, Vinagres y Aderezos",
+      "categories": [
+        "aderezos"
+      ],
+      "image": "/images/products/ketchup-danica-x-250-g.webp",
+      "featured": false,
+      "offer": false,
+      "inStock": true
+    },
+    {
+      "id": "308b4909-0108-4e28-89c6-431154eb43fd",
+      "slug": "salsa-golf-danica-x-250-g",
+      "name": "Salsa Golf Dánica x 250 g",
+      "description": "Salsa golf suave y cremosa marca Dánica en práctico envase doy pack con tapa dosificadora. Libre de gluten (Sin TACC).",
+      "price": 2000,
+      "originalPrice": null,
+      "discount": null,
+      "category": "aderezos",
+      "categoryLabel": "Aceites, Vinagres y Aderezos",
+      "categories": [
+        "aderezos"
+      ],
+      "image": "/images/products/salsa-golf-danica-x-250-g.webp",
+      "featured": false,
+      "offer": false,
+      "inStock": true
+    },
+    {
+      "id": "0de401c1-8559-4cc5-a890-43dd9c138ea5",
+      "slug": "mayonesa-suave-mayodan-x-250-g",
+      "name": "Mayonesa Suave Mayodan x 250 g",
+      "description": "Mayonesa suave y liviana marca Mayodan reducida en calorías, libre de gluten (Sin TACC), en práctico envase doy pack de 250 ml.",
+      "price": 1500,
+      "originalPrice": null,
+      "discount": null,
+      "category": "aderezos",
+      "categoryLabel": "Aceites, Vinagres y Aderezos",
+      "categories": [
+        "aderezos"
+      ],
+      "image": "/images/products/mayonesa-suave-mayodan-x-250-g.webp",
+      "featured": false,
+      "offer": false,
+      "inStock": true
+    },
+    {
+      "id": "f95d1b7b-3a50-46b8-a387-482455dea287",
+      "slug": "chizitos-sabor-queso-rikitos-x-1-kg",
+      "name": "Chizitos Sabor Queso Rikitos x 1 kg",
+      "description": "Palitos de maíz sabor queso (chizitos) marca Rikitos en presentación de 1 kg. Ideales para picadas, previas y cumpleaños.",
+      "price": 4800,
+      "originalPrice": null,
+      "discount": null,
+      "category": "snacks",
+      "categoryLabel": "Snacks Salados",
+      "categories": [
+        "snacks"
+      ],
+      "image": "/images/products/chizitos-sabor-queso-rikitos-x-1-kg.webp",
+      "featured": false,
+      "offer": false,
+      "inStock": true
+    },
+    {
+      "id": "a88c9101-3f1b-4d2f-9bdd-4939d6a9c85d",
+      "slug": "mayonesa-suave-mayodan-x-500-g",
+      "name": "Mayonesa Suave Mayodan x 500 g",
+      "description": "Mayonesa suave y liviana marca Mayodan reducida en calorías, libre de gluten (Sin TACC), en envase doy pack con pico dosificador de 500 ml.",
+      "price": 2000,
+      "originalPrice": null,
+      "discount": null,
+      "category": "aderezos",
+      "categoryLabel": "Aceites, Vinagres y Aderezos",
+      "categories": [
+        "aderezos"
+      ],
+      "image": "/images/products/mayonesa-suave-mayodan-x-500-g.webp",
+      "featured": false,
+      "offer": false,
+      "inStock": true
+    },
+    {
+      "id": "1ef9eeb6-dca6-4631-a28b-598990cc37f1",
+      "slug": "palitos-salados-clasicos-rikitos-x-1-kg",
+      "name": "Palitos Salados Clásicos Rikitos x 1 kg",
+      "description": "Palitos salados sabor original marca Rikitos en bolsa de 1 kg. Crocantes y rendidores para picadas, cumpleaños y eventos.",
+      "price": 5800,
+      "originalPrice": null,
+      "discount": null,
+      "category": "snacks",
+      "categoryLabel": "Snacks Salados",
+      "categories": [
+        "snacks"
+      ],
+      "image": "/images/products/palitos-salados-clasicos-rikitos-x-1-kg.webp",
+      "featured": false,
+      "offer": false,
+      "inStock": true
+    },
+    {
+      "id": "20d194f3-7fc1-44db-b6ff-8bd5e9bff8e7",
+      "slug": "salsa-sabor-a-cheddar-danica-x-1-kg",
+      "name": "Salsa Sabor a Cheddar Dánica x 1 kg",
+      "description": "Salsa cremosa sabor a queso cheddar marca Dánica en presentación familiar/gastronómica doy pack de 1 kg. Ideal para papas fritas, panchos y eventos.",
+      "price": 6300,
+      "originalPrice": null,
+      "discount": null,
+      "category": "aderezos",
+      "categoryLabel": "Aceites, Vinagres y Aderezos",
+      "categories": [
+        "aderezos"
+      ],
+      "image": "/images/products/salsa-sabor-a-cheddar-danica-x-1-kg.webp",
+      "featured": false,
+      "offer": false,
+      "inStock": true
+    },
+    {
+      "id": "01e41104-4e2a-4a08-b974-8f02575a8712",
+      "slug": "mayonesa-suave-mayodan-x-1-kg",
+      "name": "Mayonesa Suave Mayodan x 1 kg",
+      "description": "Mayonesa suave y liviana marca Mayodan reducida en calorías, libre de gluten (Sin TACC), en envase familiar doy pack con tapa de 1000 ml.",
+      "price": 4000,
+      "originalPrice": null,
+      "discount": null,
+      "category": "aderezos",
+      "categoryLabel": "Aceites, Vinagres y Aderezos",
+      "categories": [
+        "aderezos"
+      ],
+      "image": "/images/products/mayonesa-suave-mayodan-x-1-kg.webp",
+      "featured": false,
+      "offer": false,
+      "inStock": true
+    },
+    {
+      "id": "c13b7b90-b070-4d5e-bb09-90e7ed247612",
+      "slug": "promo-24-superpanchos-con-aderezo",
+      "name": "Promo 24 Superpanchos con Aderezo",
+      "description": "24 superpanchos con pan artesanal, acompañados de 1 aderezo de 250 gramos a elección. Una excelente opción para reuniones, cumpleaños y encuentros…",
+      "price": 29000,
+      "originalPrice": null,
+      "discount": null,
+      "category": "panchos",
+      "categoryLabel": "Panchos",
+      "categories": [
+        "promos",
+        "panchos"
+      ],
+      "image": "/images/products/promo-24-superpanchos-con-aderezo.webp",
+      "featured": false,
+      "offer": false,
+      "inStock": true
+    },
+    {
+      "id": "1b49205d-87fd-40c0-9a78-93748551c3fe",
+      "slug": "mani-crocante-saborizado-rikitos-x-1-kg",
+      "name": "Maní Crocante Saborizado Rikitos x 1 kg",
+      "description": "Maní crocante saborizado marca Rikitos en presentación de 1 kg. Elegí tu sabor favorito para acompañar cualquier picada.",
+      "price": 5800,
+      "originalPrice": null,
+      "discount": null,
+      "category": "snacks",
+      "categoryLabel": "Snacks Salados",
+      "categories": [
+        "snacks"
+      ],
+      "image": "/images/products/mani-crocante-saborizado-rikitos-x-1-kg.webp",
+      "featured": false,
+      "offer": false,
+      "inStock": true
+    },
+    {
+      "id": "2e872461-e669-4848-a142-940a47eef2dd",
+      "slug": "salsa-sabor-queso-cheddar-benidorm-x-500-g",
+      "name": "Salsa Sabor Queso Cheddar Benidorm x 500 g",
+      "description": "Salsa cremosa sabor queso cheddar marca Benidorm en envase con pico dosificador de 500 g. Ideal para papas fritas, hamburguesas y nachos.",
+      "price": 4500,
+      "originalPrice": null,
+      "discount": null,
+      "category": "aderezos",
+      "categoryLabel": "Aceites, Vinagres y Aderezos",
+      "categories": [
+        "aderezos"
+      ],
+      "image": "/images/products/salsa-sabor-queso-cheddar-benidorm-x-500-g.webp",
+      "featured": false,
+      "offer": false,
+      "inStock": true
+    },
+    {
+      "id": "e2034f4f-6ac9-42d0-8c62-94acfdfbabb1",
+      "slug": "combo-x12-hamburguesas",
+      "name": "Combo x12 Hamburguesas",
+      "description": "Disfrutá de 12 deliciosas hamburguesas de 80 gramos cada una, acompañadas de 12 panes artesanales y 1 aderezo de 250 gramos para darle el toque…",
+      "price": 19500,
+      "originalPrice": null,
+      "discount": null,
+      "category": "burgers",
+      "categoryLabel": "Burger",
+      "categories": [
+        "promos",
+        "burgers"
+      ],
+      "image": "/images/products/combo-x12-hamburguesas.webp",
+      "featured": false,
+      "offer": false,
+      "inStock": true
+    },
+    {
+      "id": "9463e755-cacb-4ebc-9200-98941c494b47",
+      "slug": "salsa-sabor-queso-parmesano-benidorm-x-500-g",
+      "name": "Salsa Sabor Queso Parmesano Benidorm x 500 g",
+      "description": "Salsa cremosa sabor queso parmesano marca Benidorm en envase de 500 g con tapa dosificadora. Ideal para pastas, milanesas y picadas.",
+      "price": 4500,
+      "originalPrice": null,
+      "discount": null,
+      "category": "aderezos",
+      "categoryLabel": "Aceites, Vinagres y Aderezos",
+      "categories": [
+        "aderezos"
+      ],
+      "image": "/images/products/salsa-sabor-queso-parmesano-benidorm-x-500-g.webp",
+      "featured": false,
+      "offer": false,
+      "inStock": true
+    },
+    {
+      "id": "e8293e28-fb51-45b4-a23d-9b0fc6d427e3",
+      "slug": "salsa-chimichurri-benidorm-x-500-g",
+      "name": "Salsa Chimichurri Benidorm x 500 g",
+      "description": "Salsa chimichurri lista para usar marca Benidorm en envase con pico dosificador de 500 g. Ideal para choripanes, carnes y sándwiches.",
+      "price": 4500,
+      "originalPrice": null,
+      "discount": null,
+      "category": "aderezos",
+      "categoryLabel": "Aceites, Vinagres y Aderezos",
+      "categories": [
+        "aderezos"
+      ],
+      "image": "/images/products/salsa-chimichurri-benidorm-x-500-g.webp",
+      "featured": false,
+      "offer": false,
+      "inStock": true
+    },
+    {
+      "id": "9a06a6cf-369a-4a0b-97bb-9b1c86e34d9f",
+      "slug": "pochoclo-dulce-artesanal-zia-carmela-x-1-kg",
+      "name": "Pochoclo Dulce Artesanal Zia Carmela x 1 kg",
+      "description": "Pochoclo dulce de elaboración artesanal marca Zia Carmela en bolsa de 1 kg. Listo para comer en eventos, cumpleaños o noches de película.",
+      "price": 4800,
+      "originalPrice": null,
+      "discount": null,
+      "category": "snacks",
+      "categoryLabel": "Snacks y Picadas",
+      "categories": [
+        "snacks"
+      ],
+      "image": "/images/products/pochoclo-dulce-artesanal-zia-carmela-x-1-kg.webp",
+      "featured": false,
+      "offer": false,
+      "inStock": true
+    },
+    {
+      "id": "d26a425f-48e2-4619-a46b-a0bded6d57b3",
+      "slug": "promo-10-paty-cancha-xl-con-pan-maxi-artesanal",
+      "name": "Promo 10 Paty Cancha XL con Pan Maxi Artesanal",
+      "description": "Ideal para compartir y disfrutar! 🍔🔥 Incluye: - 10 hamburguesas Paty Cancha de 125 g cada una. - 10 panes maxi artesanales. - 1 aderezo de 250 g…",
+      "price": 36000,
+      "originalPrice": null,
+      "discount": null,
+      "category": "burgers",
+      "categoryLabel": "Burger",
+      "categories": [
+        "promos",
+        "burgers"
+      ],
+      "image": "/images/products/promo-10-paty-cancha-xl-con-pan-maxi-artesanal.webp",
+      "featured": false,
+      "offer": false,
+      "inStock": true
+    },
+    {
+      "id": "12202a23-07ae-428e-adc7-a292044f842a",
+      "slug": "salsa-sabor-queso-roquefort-benidorm-x-500-g",
+      "name": "Salsa Sabor Queso Roquefort Benidorm x 500 g",
+      "description": "Salsa cremosa sabor queso roquefort marca Benidorm en envase de 500 g con tapa dosificadora. Ideal para papas, carnes y picadas.",
+      "price": 4500,
+      "originalPrice": null,
+      "discount": null,
+      "category": "aderezos",
+      "categoryLabel": "Aceites, Vinagres y Aderezos",
+      "categories": [
+        "aderezos"
+      ],
+      "image": "/images/products/salsa-sabor-queso-roquefort-benidorm-x-500-g.webp",
+      "featured": false,
+      "offer": false,
+      "inStock": true
+    },
+    {
+      "id": "80397aeb-dd87-4a5e-8dc0-a550ec82d3e9",
+      "slug": "combo-x16-hamburguesas",
+      "name": "Combo x16 Hamburguesas",
+      "description": "Llevate 16 hamburguesas de 80 gramos cada una, con sus respectivos panes artesanales y 1 aderezo de 250 gramos. Una opción ideal para reuniones…",
+      "price": 25800,
+      "originalPrice": null,
+      "discount": null,
+      "category": "burgers",
+      "categoryLabel": "Burger",
+      "categories": [
+        "promos",
+        "burgers"
+      ],
+      "image": "/images/products/combo-x16-hamburguesas.webp",
+      "featured": false,
+      "offer": false,
+      "inStock": true
+    },
+    {
+      "id": "a3a3de06-eb90-42a1-8ee4-aaef2c263fae",
+      "slug": "papas-pay-x-1-kg",
+      "name": "Papas Pay x 1 kg",
+      "description": "Papas pay crocantes en presentación de 1 kg, ideales para compartir o utilizar en tus preparaciones.",
+      "price": 13700,
+      "originalPrice": null,
+      "discount": null,
+      "category": "snacks",
+      "categoryLabel": "Papas pay",
+      "categories": [
+        "snacks"
+      ],
+      "image": "/images/products/papas-pay-x-1-kg.webp",
+      "featured": false,
+      "offer": false,
+      "inStock": true
+    },
+    {
+      "id": "55bc087e-f4e7-4ee6-97a4-b215a0a429c7",
+      "slug": "salsa-sabor-salame-benidorm-x-500-g",
+      "name": "Salsa Sabor Salame Benidorm x 500 g",
+      "description": "Salsa saborizada estilo salame marca Benidorm en envase de 500 g con pico dosificador. Ideal para picadas, sándwiches y snacks.",
+      "price": 4500,
+      "originalPrice": null,
+      "discount": null,
+      "category": "aderezos",
+      "categoryLabel": "Aceites, Vinagres y Aderezos",
+      "categories": [
+        "aderezos"
+      ],
+      "image": "/images/products/salsa-sabor-salame-benidorm-x-500-g.webp",
+      "featured": false,
+      "offer": false,
+      "inStock": true
+    },
+    {
+      "id": "50696306-2b45-4761-98ce-bbe3e6795c1e",
+      "slug": "salsa-aji-picante-benidorm-x-500-g",
+      "name": "Salsa Ají Picante Benidorm x 500 g",
+      "description": "Salsa de ají picante marca Benidorm en práctico envase de 500 g con tapa dosificadora. Para darle un toque intenso a tus comidas.",
+      "price": 4500,
+      "originalPrice": null,
+      "discount": null,
+      "category": "aderezos",
+      "categoryLabel": "Aceites, Vinagres y Aderezos",
+      "categories": [
+        "aderezos"
+      ],
+      "image": "/images/products/salsa-aji-picante-benidorm-x-500-g.webp",
+      "featured": false,
+      "offer": false,
+      "inStock": true
+    },
+    {
+      "id": "93ac0f92-c7c0-4896-be70-c7aef7cb2a67",
+      "slug": "promo-30-superpanchos-con-pan-aderezo",
+      "name": "Promo 30 Superpanchos con Pan + Aderezo",
+      "description": "¡Una promo ideal para reuniones, cumpleaños o para compartir en familia! 🌭😋 Incluye: - 30 panchos cortos. - 30 panes. - 1 aderezo de 250 g. ¡Una…",
+      "price": 19900,
+      "originalPrice": null,
+      "discount": null,
+      "category": "panchos",
+      "categoryLabel": "Panchos",
+      "categories": [
+        "promos",
+        "panchos"
+      ],
+      "image": "/images/products/promo-30-superpanchos-con-pan-aderezo.webp",
+      "featured": false,
+      "offer": false,
+      "inStock": true
+    },
+    {
+      "id": "6dc3089b-15b7-4188-8f35-c9785cd6796d",
+      "slug": "tutucas-maiz-inflado-azucarado-rikitos-x-1-kg",
+      "name": "Tutucas Maíz Inflado Azucarado Rikitos x 1 kg",
+      "description": "Maíz inflado azucarado (tutucas) marca Rikitos en bolsa de 1 kg. Livianas, crocantes y listas para disfrutar.",
+      "price": 4800,
+      "originalPrice": null,
+      "discount": null,
+      "category": "snacks",
+      "categoryLabel": "Snacks y Picadas",
+      "categories": [
+        "snacks"
+      ],
+      "image": "/images/products/tutucas-maiz-inflado-azucarado-rikitos-x-1-kg.webp",
+      "featured": false,
+      "offer": false,
+      "inStock": true
+    },
+    {
+      "id": "76c317ec-3522-45aa-90fc-cdf4838fab89",
+      "slug": "salsa-sabor-a-cheddar-danica-x-220-g",
+      "name": "Salsa Sabor a Cheddar Dánica x 220 g",
+      "description": "Salsa cremosa sabor a queso cheddar marca Dánica en doy pack de 220 g con tapa dosificadora. Ideal para dipear papas fritas, nachos y hamburguesas.",
+      "price": 2500,
+      "originalPrice": null,
+      "discount": null,
+      "category": "aderezos",
+      "categoryLabel": "Aceites, Vinagres y Aderezos",
+      "categories": [
+        "aderezos"
+      ],
+      "image": "/images/products/salsa-sabor-a-cheddar-danica-x-220-g.webp",
+      "featured": false,
+      "offer": false,
+      "inStock": true
+    },
+    {
+      "id": "be483be0-1d59-47a3-8fd3-d453f8eb74fa",
+      "slug": "mostaza-danica-x-250-g",
+      "name": "Mostaza Dánica x 250 g",
+      "description": "Aderezo a base de mostaza con selección de semillas marca Dánica en práctico envase doy pack con tapa.",
+      "price": 1900,
+      "originalPrice": null,
+      "discount": null,
+      "category": "aderezos",
+      "categoryLabel": "Aceites, Vinagres y Aderezos",
+      "categories": [
+        "aderezos"
+      ],
+      "image": "/images/products/mostaza-danica-x-250-g.webp",
+      "featured": false,
+      "offer": false,
+      "inStock": true
+    },
+    {
+      "id": "2c8eb6f6-de00-4c23-87c0-d5dcfc730a73",
+      "slug": "puflitos-dulces-de-colores-rikitos-x-1-kg",
+      "name": "Puflitos Dulces de Colores Rikitos x 1 kg",
+      "description": "Bolitas de maíz inflado dulces de colores (puflitos) marca Rikitos por 1 kg. Un clásico infaltable en fiestas infantiles y cumpleaños.",
+      "price": 4900,
+      "originalPrice": null,
+      "discount": null,
+      "category": "snacks",
+      "categoryLabel": "Snacks y Picadas",
+      "categories": [
+        "snacks"
+      ],
+      "image": "/images/products/puflitos-dulces-de-colores-rikitos-x-1-kg.webp",
+      "featured": false,
+      "offer": false,
+      "inStock": true
+    },
+    {
+      "id": "e0f70b43-bcad-4237-8c2c-e9782c4e8545",
+      "slug": "conitos-sabor-jamon-rikitos-x-1-kg",
+      "name": "Conitos Sabor Jamón Rikitos x 1 kg",
+      "description": "Conitos crocantes de maíz sabor jamón marca Rikitos, ideales para picadas, cumpleaños y reuniones.",
+      "price": 8900,
+      "originalPrice": null,
+      "discount": null,
+      "category": "snacks",
+      "categoryLabel": "Snacks Salados",
+      "categories": [
+        "snacks"
+      ],
+      "image": "/images/products/conitos-sabor-jamon-rikitos-x-1-kg.webp",
+      "featured": false,
+      "offer": false,
+      "inStock": true
+    },
+    {
+      "id": "1045fb93-6be3-4a97-86a8-e9bdc2b481a6",
+      "slug": "papas-pay-x-100-g",
+      "name": "Papas Pay x 100 g",
+      "description": "Papas pay crocantes, ideales para acompañar tus comidas o disfrutar como snack.",
+      "price": 1800,
+      "originalPrice": null,
+      "discount": null,
+      "category": "snacks",
+      "categoryLabel": "Papas pay",
+      "categories": [
+        "snacks"
+      ],
+      "image": "/images/products/papas-pay-x-100-g.webp",
+      "featured": false,
+      "offer": false,
+      "inStock": true
+    }
+  ]
+}

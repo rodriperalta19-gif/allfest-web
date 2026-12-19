@@ -1,0 +1,107 @@
+{
+  "name": "All Fest",
+  "tagline": "Promos para vos",
+  "description": "🍔 ¡Todo para tu fiesta, reunión o evento en un solo lugar! 🌭 Hamburguesas, súper panchos, pizzas, snacks y panificación artesanal propia. 🎉 Armamos combos súper completos con pan y aderezos incluidos.",
+  "phone": "+54 9 2604661073",
+  "whatsapp": "5492604661073",
+  "address": "Av. El Libertador 205, M5600 San Rafael, Mendoza",
+  "city": "San Rafael",
+  "state": "Mendoza",
+  "coords": {
+    "lat": -34.6186801,
+    "lng": -68.3309958
+  },
+  "mapsUrl": "https://www.google.com/maps/place/All+Fest/@-34.6186757,-68.3335707,17z",
+  "storeUrl": "https://almaorders.com.ar/tienda/allfest",
+  "instagram": "allfest.ok",
+  "instagramUrl": "https://www.instagram.com/allfest.ok/",
+  "email": "fiestissima.sanrafael@yahoo.com",
+  "timezone": "America/Argentina/Mendoza",
+  "schedule": {
+    "lun": {
+      "closed": false,
+      "slots": [
+        {
+          "open": "09:00",
+          "close": "13:00"
+        },
+        {
+          "open": "16:45",
+          "close": "21:00"
+        }
+      ]
+    },
+    "mar": {
+      "closed": false,
+      "slots": [
+        {
+          "open": "09:00",
+          "close": "13:00"
+        },
+        {
+          "open": "16:45",
+          "close": "21:00"
+        }
+      ]
+    },
+    "mie": {
+      "closed": false,
+      "slots": [
+        {
+          "open": "09:00",
+          "close": "13:00"
+        },
+        {
+          "open": "16:45",
+          "close": "21:00"
+        }
+      ]
+    },
+    "jue": {
+      "closed": false,
+      "slots": [
+        {
+          "open": "09:00",
+          "close": "13:00"
+        },
+        {
+          "open": "16:45",
+          "close": "21:00"
+        }
+      ]
+    },
+    "vie": {
+      "closed": false,
+      "slots": [
+        {
+          "open": "09:00",
+          "close": "13:00"
+        },
+        {
+          "open": "16:45",
+          "close": "21:00"
+        }
+      ]
+    },
+    "sab": {
+      "closed": false,
+      "slots": [
+        {
+          "open": "09:00",
+          "close": "13:00"
+        },
+        {
+          "open": "16:45",
+          "close": "21:00"
+        }
+      ]
+    },
+    "dom": {
+      "closed": true,
+      "slots": []
+    }
+  },
+  "logo": "/images/logo.webp",
+  "banner": "/images/banner.webp",
+  "almaLogo": "/images/alma-orders.png"
+}

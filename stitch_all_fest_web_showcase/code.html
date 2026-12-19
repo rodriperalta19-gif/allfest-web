@@ -1,0 +1,846 @@
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>All Fest — Promos para vos | Pedí online en Alma Orders</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-red': '#E51A1A',
+        'brand-orange': '#F7941D',
+        'brand-yellow': '#FFD400',
+        'brand-green': '#22C55E',
+        'light-primary': '#B3000F',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#D92323',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#8C4F00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#F7941D',
+        'light-on-secondary-container': '#2D1600',
+        'light-tertiary': '#715D00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFD400',
+        'light-on-tertiary-container': '#231B00',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF9F4',
+        'light-on-background': '#231511',
+        'light-surface': '#FFF9F4',
+        'light-surface-dim': '#F5E4D8',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFF3EA',
+        'light-surface-container': '#FFEAD9',
+        'light-surface-container-high': '#FFE0C7',
+        'light-surface-container-highest': '#FAD3B6',
+        'light-on-surface': '#231511',
+        'light-surface-variant': '#FFE0C7',
+        'light-on-surface-variant': '#5C4033',
+        'light-outline': '#8C6B5B',
+        'light-outline-variant': '#E6C7B5',
+        'light-inverse-surface': '#38241C',
+        'light-inverse-on-surface': '#FFF3EA',
+        'light-inverse-primary': '#FFB4AB',
+        'dark-primary': '#FFB4AB',
+        'dark-on-primary': '#690005',
+        'dark-primary-container': '#D92323',
+        'dark-on-primary-container': '#FFFFFF',
+        'dark-secondary': '#FFB874',
+        'dark-on-secondary': '#4B2800',
+        'dark-secondary-container': '#D47B00',
+        'dark-on-secondary-container': '#2A2A2A',
+        'dark-tertiary': '#FFE177',
+        'dark-on-tertiary': '#3B2F00',
+        'dark-tertiary-container': '#CBA800',
+        'dark-on-tertiary-container': '#231B00',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#1E120E',
+        'dark-on-background': '#FCEAE0',
+        'dark-surface': '#1E120E',
+        'dark-surface-dim': '#1E120E',
+        'dark-surface-bright': '#453129',
+        'dark-surface-container-lowest': '#160C09',
+        'dark-surface-container-low': '#261813',
+        'dark-surface-container': '#2E1E18',
+        'dark-surface-container-high': '#3A2720',
+        'dark-surface-container-highest': '#473129',
+        'dark-on-surface': '#FCEAE0',
+        'dark-surface-variant': '#5C4033',
+        'dark-on-surface-variant': '#E6C7B5',
+        'dark-outline': '#AD8D7C',
+        'dark-outline-variant': '#5C4033',
+        'dark-inverse-surface': '#FCEAE0',
+        'dark-inverse-on-surface': '#38241C',
+        'dark-inverse-primary': '#BF0613',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Boogaloo"', 'sans-serif'],
+        'headline': ['"Boogaloo"', 'sans-serif'],
+        'title': ['"Capriola"', 'sans-serif'],
+        'body': ['"Capriola"', 'sans-serif'],
+        'label': ['"Capriola"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '60px', letterSpacing: '0.25px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '0.25px', fontWeight: '400' }],
+        'headline-lg': ['40px', { lineHeight: '44px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '32px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'headline-md': ['28px', { lineHeight: '32px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '400' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Boogaloo&amp;family=Capriola&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    html { scroll-behavior: smooth; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Top Navigation -->
+    <header class="sticky top-0 z-40 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-sm md:gap-gutter-md">
+        <a href="#inicio" class="flex items-center gap-gutter-sm shrink-0">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBFMY5xkMjiiHxWP6AV2MlDMvf-PaVe7LCHeq4dQySkkGLJQoSI2Q4x14t9hN_jX_DZsQsGV34tuYu2SqwbCqJcbCcQWu0GGNN19t-WSyezIA68I-e0jy4ns7CVfET9iq2U1ObuQvbl1YEwK46x1fpCiRJ9VfbCFJJ5jWk74VWEw5ieOxPyJqihGyBMN3PnNn4P1dLEkOIEDbdWOTE6Z6M_Rgi5Xg5x0RLInUmBK_dOWPerIGjLnIkPn6k" alt="Logo All Fest" class="w-10 h-10 md:w-12 md:h-12 rounded-full object-cover border-2 border-brand-orange">
+          <div class="flex flex-col">
+            <span class="font-headline text-headline-md text-light-primary leading-none" data-design-text-token="headline-md">ALL FEST</span>
+            <span class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Promos para vos</span>
+          </div>
+        </a>
+
+        <nav class="hidden md:flex items-center gap-gutter-xl" aria-label="Navegación principal">
+          <a href="#inicio" class="font-body text-label-lg text-light-primary border-b-2 border-light-primary pb-1" data-design-text-token="label-lg">Inicio</a>
+          <a href="#catalogo" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">Combos</a>
+          <a href="#nosotros" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">Nosotros</a>
+          <a href="#oferta" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">Oferta</a>
+          <a href="#contacto" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">Ubicación</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm shrink-0">
+          <a href="https://almaorders.com.ar/tienda/allfest" target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-xs md:gap-gutter-sm px-gutter-md md:px-gutter-lg py-2 md:py-2.5 rounded-full bg-light-primary text-light-on-primary font-body hover:bg-light-primary-container transition-colors duration-state-change ease-state-change shadow-sm">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">shopping_bag</span>
+            <span class="sm:hidden text-label-md" data-design-text-token="label-md">Pedir</span>
+            <span class="hidden sm:inline text-label-lg" data-design-text-token="label-lg">Pedir en Alma Orders</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- Hero Section -->
+      <section id="inicio" class="relative overflow-hidden pt-gutter-xl pb-16">
+        <div class="max-w-7xl mx-auto px-gutter-lg grid grid-cols-1 lg:grid-cols-12 items-center gap-gutter-xl">
+          <!-- Left Copy -->
+          <div class="lg:col-span-6 flex flex-col items-start gap-gutter-lg">
+            <span data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" class="inline-flex items-center gap-gutter-sm px-gutter-md py-1.5 rounded-full bg-light-surface-container text-light-on-surface-variant font-body text-label-md">
+              <span class="material-symbols-outlined text-body-md text-light-primary" aria-hidden="true">celebration</span>
+              <span data-design-text-token="label-md">San Rafael, Mendoza · Abierto hasta las 21:00</span>
+            </span>
+
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-headline text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance">
+              ¡Todo para tu fiesta y reunión en un solo lugar!
+            </h1>
+
+            <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">
+              Hamburguesas, súper panchos, pizzetas, snacks y panificación artesanal propia. Armamos combos súper completos con pan y aderezos incluidos para disfrutar sin complicarte.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-gutter-md pt-1">
+              <a href="https://almaorders.com.ar/tienda/allfest" target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded-full bg-light-primary text-light-on-primary font-body text-label-lg hover:bg-light-primary-container transition-colors duration-state-change ease-state-change shadow-md">
+                <span data-design-text-token="label-lg">Comprar en Alma Orders</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Visual -->
+          <div class="lg:col-span-6 relative">
+            <div class="relative rounded-xl bg-brand-orange p-gutter-md shadow-lg">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBTBEe5R1-hXtCFu92BlBd8FNpLIW_did8CO2XlO1TJr8RW_PSSHirgU-f3WJS4wUPU_gTME1Dg1eS2U8ySNNmqZQaA-xTYD7MvErnjfFCBb-Yfp6sSMeUxB7n2LrbswQM_rBwC5rMB8jsWueonlMWbixj_rxwA1TX_ILMERICOspiT_L1tJYU1VkcYo3hpRRUcr2hp6HyUMJ5wf_ctSTJOeEeiFFCMObdhFeFCrhPIKiV0sq8afccw6JU" alt="Combo fiesta All Fest con hamburguesas, súper panchos y papas fritas" class="w-full h-80 md:h-96 object-cover rounded-lg shadow-md">
+              <!-- Sunny Yellow Promo Badge -->
+              <div class="absolute -top-4 -right-2 md:right-4 bg-brand-yellow text-light-on-tertiary-container rounded-full w-24 h-24 flex flex-col items-center justify-center shadow-md border-2 border-light-surface-container-lowest">
+                <span class="font-body text-label-md leading-tight" data-design-text-token="label-md">Hasta</span>
+                <span class="font-headline text-headline-md leading-none tabular-nums" data-design-text-token="headline-md">14%</span>
+                <span class="font-body text-label-sm leading-tight" data-design-text-token="label-sm">OFF</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4-Item Trust Strip (Foodie reference pattern) -->
+        <div class="max-w-6xl mx-auto px-gutter-lg mt-gutter-xl">
+          <div class="bg-light-surface-container-lowest rounded-xl shadow-md border border-light-outline-variant p-gutter-lg grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg">
+            <div class="flex items-center gap-gutter-md">
+              <div class="w-12 h-12 rounded-full bg-light-surface-container flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">bakery_dining</span>
+              </div>
+              <div>
+                <h2 class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">Panificación Propia</h2>
+                <p class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Pan artesanal fresco</p>
+              </div>
+            </div>
+
+            <div class="flex items-center gap-gutter-md">
+              <div class="w-12 h-12 rounded-full bg-light-surface-container flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">lunch_dining</span>
+              </div>
+              <div>
+                <h2 class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">Combos Completos</h2>
+                <p class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Con pan y aderezos</p>
+              </div>
+            </div>
+
+            <div class="flex items-center gap-gutter-md">
+              <div class="w-12 h-12 rounded-full bg-light-surface-container flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">schedule</span>
+              </div>
+              <div>
+                <h2 class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">Súper Rápido</h2>
+                <p class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Listo en 10–25 min</p>
+              </div>
+            </div>
+
+            <div class="flex items-center gap-gutter-md">
+              <div class="px-2.5 py-2 rounded-sm bg-light-surface-container flex items-center justify-center shrink-0">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAMazyYegtvhun3R5cCkbXGDO-f2E3V5bNzD-Ryyr22MxWC6n6TzUtAWOuqrsgyqkUKwPIot5f49xH7Utv8G2ib9DfcwUnk1Ztb2fm7_XhfToyAA-p4TxkdE9opx5gl8AeULSnCs1Iaxk3CgLtgP67Y0OZWiqUvE_Wg6ur6OMrpRB6ltRczzba8eb16EGvHZhhzOWzONRqLJvUVLctv5z-6JVvgxUg5JV24EdWfqPxEDBReskRaoh-9N1EK" alt="Alma Orders" class="h-5 w-auto object-contain">
+              </div>
+              <div>
+                <h2 class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">Alma Orders</h2>
+                <p class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">38 productos online</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Popular Combos & Catalog Grid -->
+      <section id="catalogo" class="py-12">
+        <div class="max-w-7xl mx-auto px-gutter-lg flex flex-col gap-gutter-xl">
+          <div class="text-center flex flex-col items-center gap-gutter-sm">
+            <div class="inline-flex items-center gap-gutter-sm px-gutter-md py-1.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant shadow-sm">
+              <span class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Tienda oficial en</span>
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAMazyYegtvhun3R5cCkbXGDO-f2E3V5bNzD-Ryyr22MxWC6n6TzUtAWOuqrsgyqkUKwPIot5f49xH7Utv8G2ib9DfcwUnk1Ztb2fm7_XhfToyAA-p4TxkdE9opx5gl8AeULSnCs1Iaxk3CgLtgP67Y0OZWiqUvE_Wg6ur6OMrpRB6ltRczzba8eb16EGvHZhhzOWzONRqLJvUVLctv5z-6JVvgxUg5JV24EdWfqPxEDBReskRaoh-9N1EK" alt="Alma Orders" class="h-5 w-auto object-contain">
+            </div>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">
+              Combos y Productos Destacados
+            </h2>
+            <p class="font-body text-body-md text-light-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-md">
+              Elegí tu combo favorito y completá tu compra directamente en nuestra tienda oficial de Alma Orders.
+            </p>
+          </div>
+
+          <!-- Category Filter Chips -->
+          <div class="flex flex-wrap items-center justify-center gap-gutter-sm" role="tablist" aria-label="Filtrar productos por categoría">
+            <button type="button" data-filter="all" data-component-id="chip-filter-selected" data-component-type="chip" data-component-variant="filter" aria-pressed="true" class="filter-tab px-gutter-md py-2 rounded-full bg-light-primary text-light-on-primary font-body text-label-md transition-colors duration-state-change cursor-pointer">
+              <span data-design-text-token="label-md">Todos</span>
+            </button>
+            <button type="button" data-filter="promos" data-component-id="chip-action" data-component-type="chip" data-component-variant="action" aria-pressed="false" class="filter-tab px-gutter-md py-2 rounded-full bg-light-surface-container text-light-on-surface-variant font-body text-label-md hover:bg-light-surface-container-high transition-colors duration-state-change cursor-pointer">
+              <span data-design-text-token="label-md">Promos</span>
+            </button>
+            <button type="button" data-filter="burgers" data-component-id="chip-action" data-component-type="chip" data-component-variant="action" aria-pressed="false" class="filter-tab px-gutter-md py-2 rounded-full bg-light-surface-container text-light-on-surface-variant font-body text-label-md hover:bg-light-surface-container-high transition-colors duration-state-change cursor-pointer">
+              <span data-design-text-token="label-md">Hamburguesas</span>
+            </button>
+            <button type="button" data-filter="panchos" data-component-id="chip-action" data-component-type="chip" data-component-variant="action" aria-pressed="false" class="filter-tab px-gutter-md py-2 rounded-full bg-light-surface-container text-light-on-surface-variant font-body text-label-md hover:bg-light-surface-container-high transition-colors duration-state-change cursor-pointer">
+              <span data-design-text-token="label-md">Superpanchos</span>
+            </button>
+            <button type="button" data-filter="snacks" data-component-id="chip-action" data-component-type="chip" data-component-variant="action" aria-pressed="false" class="filter-tab px-gutter-md py-2 rounded-full bg-light-surface-container text-light-on-surface-variant font-body text-label-md hover:bg-light-surface-container-high transition-colors duration-state-change cursor-pointer">
+              <span data-design-text-token="label-md">Snacks y Pizzetas</span>
+            </button>
+          </div>
+
+          <!-- 4-Column Product Grid -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch" id="product-grid">
+
+            <!-- Product 1 -->
+            <article data-category="promos panchos" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="product-card h-full bg-light-surface-container-lowest rounded-md p-gutter-md shadow-sm border border-light-outline-variant flex flex-col justify-between gap-gutter-md hover:border-light-primary transition-colors duration-state-change">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="relative overflow-hidden rounded-sm">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrAQyqMrQicJsP73n1d915MGBT6LQH36WjBXzJDpHaeCVjCe-6oF4M_PqzK13S2RkWYUF3NbZGymci6DCFCAOX_vvGeUMwURzbQ2NwLuOO9MoEPG9xZ1s4-lUkiDlNov6BFBkxJc08WcvdeeRfzKUnMj-EztFaio6_06wb0hvHgu-3UkuZ2op3GbJ7Jwq11eJfdN95MlAKgjKd_Eyy_wjR_uBJl5xs0388fpJlLfTgmfxlpu-rYSsYTaaiXITq4" alt="Promo 36 Superpanchos con Aderezo" class="w-full h-44 object-cover">
+                  <span class="absolute top-2 left-2 px-2.5 py-0.5 rounded-full bg-brand-yellow text-light-on-tertiary-container font-body text-label-sm tabular-nums" data-design-text-token="label-sm">-11%</span>
+                </div>
+                <h3 class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">Promo 36 Superpanchos</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">36 superpanchos con pan artesanal + 1 aderezo de 250 g a elección.</p>
+              </div>
+              <footer class="flex flex-col gap-gutter-sm pt-2 border-t border-light-outline-variant">
+                <div class="flex items-center justify-between gap-gutter-xs">
+                  <div class="flex items-baseline gap-gutter-xs">
+                    <span class="font-body text-title-lg text-light-primary tabular-nums" data-design-text-token="title-lg">$39.900</span>
+                    <span class="font-body text-label-md text-light-outline line-through tabular-nums" data-design-text-token="label-md">$44.900</span>
+                  </div>
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrAMazyYegtvhun3R5cCkbXGDO-f2E3V5bNzD-Ryyr22MxWC6n6TzUtAWOuqrsgyqkUKwPIot5f49xH7Utv8G2ib9DfcwUnk1Ztb2fm7_XhfToyAA-p4TxkdE9opx5gl8AeULSnCs1Iaxk3CgLtgP67Y0OZWiqUvE_Wg6ur6OMrpRB6ltRczzba8eb16EGvHZhhzOWzONRqLJvUVLctv5z-6JVvgxUg5JV24EdWfqPxEDBReskRaoh-9N1EK" alt="Alma Orders" class="h-4 w-auto object-contain shrink-0">
+                </div>
+                <a href="https://almaorders.com.ar/tienda/allfest" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-primary text-light-on-primary font-body text-label-md hover:bg-light-primary-container transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-body-md" aria-hidden="true">shopping_bag</span>
+                  <span data-design-text-token="label-md">Pedir en Alma Orders</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- Product 2 -->
+            <article data-category="promos burgers" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="product-card h-full bg-light-surface-container-lowest rounded-md p-gutter-md shadow-sm border border-light-outline-variant flex flex-col justify-between gap-gutter-md hover:border-light-primary transition-colors duration-state-change">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="relative overflow-hidden rounded-sm">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrAnT7_9NxQ45FzK_EUmWNcoVYuDOSSipzwuCzpLYMC_-pkHAjQoHq8bhpXoPILlGEFOH-FAfjAj43oLJ7k9LsY6BIlvRNyfyKQGphRDXSSXu1qqU7aUAIbsIqXVmv1d5Kiwwa4gdpnGeUg8m35evnFhuA6YrUaWfjXnEReoeblqFRdKf_7Mwgnv9Dc5jY2NOSiNLuxjM3p3xP3wuylPMZipr9LbiFb2wFkgYMpNfKaA9hGYv2OF1ZGJRXBbDDc" alt="Combo x20 Hamburguesas" class="w-full h-44 object-cover">
+                  <span class="absolute top-2 left-2 px-2.5 py-0.5 rounded-full bg-brand-yellow text-light-on-tertiary-container font-body text-label-sm tabular-nums" data-design-text-token="label-sm">-12%</span>
+                </div>
+                <h3 class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">Combo x20 Hamburguesas</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">20 hamburguesas de 80 g, 20 panes artesanales y 1 aderezo de 250 g.</p>
+              </div>
+              <footer class="flex flex-col gap-gutter-sm pt-2 border-t border-light-outline-variant">
+                <div class="flex items-center justify-between gap-gutter-xs">
+                  <div class="flex items-baseline gap-gutter-xs">
+                    <span class="font-body text-title-lg text-light-primary tabular-nums" data-design-text-token="title-lg">$32.000</span>
+                    <span class="font-body text-label-md text-light-outline line-through tabular-nums" data-design-text-token="label-md">$36.500</span>
+                  </div>
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrAMazyYegtvhun3R5cCkbXGDO-f2E3V5bNzD-Ryyr22MxWC6n6TzUtAWOuqrsgyqkUKwPIot5f49xH7Utv8G2ib9DfcwUnk1Ztb2fm7_XhfToyAA-p4TxkdE9opx5gl8AeULSnCs1Iaxk3CgLtgP67Y0OZWiqUvE_Wg6ur6OMrpRB6ltRczzba8eb16EGvHZhhzOWzONRqLJvUVLctv5z-6JVvgxUg5JV24EdWfqPxEDBReskRaoh-9N1EK" alt="Alma Orders" class="h-4 w-auto object-contain shrink-0">
+                </div>
+                <a href="https://almaorders.com.ar/tienda/allfest" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-primary text-light-on-primary font-body text-label-md hover:bg-light-primary-container transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-body-md" aria-hidden="true">shopping_bag</span>
+                  <span data-design-text-token="label-md">Pedir en Alma Orders</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- Product 3 -->
+            <article data-category="promos panchos" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="product-card h-full bg-light-surface-container-lowest rounded-md p-gutter-md shadow-sm border border-light-outline-variant flex flex-col justify-between gap-gutter-md hover:border-light-primary transition-colors duration-state-change">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="relative overflow-hidden rounded-sm">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrAQyqMrQicJsP73n1d915MGBT6LQH36WjBXzJDpHaeCVjCe-6oF4M_PqzK13S2RkWYUF3NbZGymci6DCFCAOX_vvGeUMwURzbQ2NwLuOO9MoEPG9xZ1s4-lUkiDlNov6BFBkxJc08WcvdeeRfzKUnMj-EztFaio6_06wb0hvHgu-3UkuZ2op3GbJ7Jwq11eJfdN95MlAKgjKd_Eyy_wjR_uBJl5xs0388fpJlLfTgmfxlpu-rYSsYTaaiXITq4" alt="Combo x12 Superpanchos más Papas" class="w-full h-44 object-cover">
+                  <span class="absolute top-2 left-2 px-2.5 py-0.5 rounded-full bg-brand-yellow text-light-on-tertiary-container font-body text-label-sm tabular-nums" data-design-text-token="label-sm">-13%</span>
+                </div>
+                <h3 class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">Combo x12 Superpanchos + Papas</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">12 superpanchos con pan artesanal, aderezo 250 g y 700 g de papas prefritas.</p>
+              </div>
+              <footer class="flex flex-col gap-gutter-sm pt-2 border-t border-light-outline-variant">
+                <div class="flex items-center justify-between gap-gutter-xs">
+                  <div class="flex items-baseline gap-gutter-xs">
+                    <span class="font-body text-title-lg text-light-primary tabular-nums" data-design-text-token="title-lg">$20.500</span>
+                    <span class="font-body text-label-md text-light-outline line-through tabular-nums" data-design-text-token="label-md">$23.500</span>
+                  </div>
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrAMazyYegtvhun3R5cCkbXGDO-f2E3V5bNzD-Ryyr22MxWC6n6TzUtAWOuqrsgyqkUKwPIot5f49xH7Utv8G2ib9DfcwUnk1Ztb2fm7_XhfToyAA-p4TxkdE9opx5gl8AeULSnCs1Iaxk3CgLtgP67Y0OZWiqUvE_Wg6ur6OMrpRB6ltRczzba8eb16EGvHZhhzOWzONRqLJvUVLctv5z-6JVvgxUg5JV24EdWfqPxEDBReskRaoh-9N1EK" alt="Alma Orders" class="h-4 w-auto object-contain shrink-0">
+                </div>
+                <a href="https://almaorders.com.ar/tienda/allfest" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-primary text-light-on-primary font-body text-label-md hover:bg-light-primary-container transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-body-md" aria-hidden="true">shopping_bag</span>
+                  <span data-design-text-token="label-md">Pedir en Alma Orders</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- Product 4 -->
+            <article data-category="promos snacks" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="product-card h-full bg-light-surface-container-lowest rounded-md p-gutter-md shadow-sm border border-light-outline-variant flex flex-col justify-between gap-gutter-md hover:border-light-primary transition-colors duration-state-change">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="relative overflow-hidden rounded-sm">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrA-qC2QpFQvJ82lwSUEIivTV6gATs-nJJk3sqN9ujqjAhCxT2Ys_6daqtp6gQReLBgz04GUmmGbRfsUk01vWk8hnJ3_DpZ7E5HVtGzxgEc5rSnQkybqpc4pPeAO-eVBPgXxuXtLkfQpbNH3OSH-D_0nkycaHT2ELvoY4EOjrwgO-4_RwN4lP7XC6PXn71uNuONkVInc8Mg6SMiP2Ma9o71SGQvd7QTQL3auB5dsqT84I5kHhKPrnzSk28v7F1o" alt="Papas Fritas Clásicas Rikitos x 1 kg" class="w-full h-44 object-cover">
+                  <span class="absolute top-2 left-2 px-2.5 py-0.5 rounded-full bg-brand-yellow text-light-on-tertiary-container font-body text-label-sm tabular-nums" data-design-text-token="label-sm">-14%</span>
+                </div>
+                <h3 class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">Papas Fritas Rikitos x 1 kg</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Papas acanaladas súper crocantes en bolsa de 1 kg para picadas y eventos.</p>
+              </div>
+              <footer class="flex flex-col gap-gutter-sm pt-2 border-t border-light-outline-variant">
+                <div class="flex items-center justify-between gap-gutter-xs">
+                  <div class="flex items-baseline gap-gutter-xs">
+                    <span class="font-body text-title-lg text-light-primary tabular-nums" data-design-text-token="title-lg">$13.300</span>
+                    <span class="font-body text-label-md text-light-outline line-through tabular-nums" data-design-text-token="label-md">$15.500</span>
+                  </div>
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrAMazyYegtvhun3R5cCkbXGDO-f2E3V5bNzD-Ryyr22MxWC6n6TzUtAWOuqrsgyqkUKwPIot5f49xH7Utv8G2ib9DfcwUnk1Ztb2fm7_XhfToyAA-p4TxkdE9opx5gl8AeULSnCs1Iaxk3CgLtgP67Y0OZWiqUvE_Wg6ur6OMrpRB6ltRczzba8eb16EGvHZhhzOWzONRqLJvUVLctv5z-6JVvgxUg5JV24EdWfqPxEDBReskRaoh-9N1EK" alt="Alma Orders" class="h-4 w-auto object-contain shrink-0">
+                </div>
+                <a href="https://almaorders.com.ar/tienda/allfest" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-primary text-light-on-primary font-body text-label-md hover:bg-light-primary-container transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-body-md" aria-hidden="true">shopping_bag</span>
+                  <span data-design-text-token="label-md">Pedir en Alma Orders</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- Product 5 -->
+            <article data-category="burgers" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="product-card h-full bg-light-surface-container-lowest rounded-md p-gutter-md shadow-sm border border-light-outline-variant flex flex-col justify-between gap-gutter-md hover:border-light-primary transition-colors duration-state-change">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="relative overflow-hidden rounded-sm">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrAnT7_9NxQ45FzK_EUmWNcoVYuDOSSipzwuCzpLYMC_-pkHAjQoHq8bhpXoPILlGEFOH-FAfjAj43oLJ7k9LsY6BIlvRNyfyKQGphRDXSSXu1qqU7aUAIbsIqXVmv1d5Kiwwa4gdpnGeUg8m35evnFhuA6YrUaWfjXnEReoeblqFRdKf_7Mwgnv9Dc5jY2NOSiNLuxjM3p3xP3wuylPMZipr9LbiFb2wFkgYMpNfKaA9hGYv2OF1ZGJRXBbDDc" alt="Combo x12 Hamburguesas Gigantes" class="w-full h-44 object-cover">
+                </div>
+                <h3 class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">Combo x12 Burgers Gigantes</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">12 hamburguesas gigantes con 12 panes maxi artesanales y 1 aderezo de 250 g.</p>
+              </div>
+              <footer class="flex flex-col gap-gutter-sm pt-2 border-t border-light-outline-variant">
+                <div class="flex items-center justify-between gap-gutter-xs">
+                  <span class="font-body text-title-lg text-light-primary tabular-nums" data-design-text-token="title-lg">$26.300</span>
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrAMazyYegtvhun3R5cCkbXGDO-f2E3V5bNzD-Ryyr22MxWC6n6TzUtAWOuqrsgyqkUKwPIot5f49xH7Utv8G2ib9DfcwUnk1Ztb2fm7_XhfToyAA-p4TxkdE9opx5gl8AeULSnCs1Iaxk3CgLtgP67Y0OZWiqUvE_Wg6ur6OMrpRB6ltRczzba8eb16EGvHZhhzOWzONRqLJvUVLctv5z-6JVvgxUg5JV24EdWfqPxEDBReskRaoh-9N1EK" alt="Alma Orders" class="h-4 w-auto object-contain shrink-0">
+                </div>
+                <a href="https://almaorders.com.ar/tienda/allfest" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-primary text-light-on-primary font-body text-label-md hover:bg-light-primary-container transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-body-md" aria-hidden="true">shopping_bag</span>
+                  <span data-design-text-token="label-md">Pedir en Alma Orders</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- Product 6 -->
+            <article data-category="panchos" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="product-card h-full bg-light-surface-container-lowest rounded-md p-gutter-md shadow-sm border border-light-outline-variant flex flex-col justify-between gap-gutter-md hover:border-light-primary transition-colors duration-state-change">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="relative overflow-hidden rounded-sm">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrAQyqMrQicJsP73n1d915MGBT6LQH36WjBXzJDpHaeCVjCe-6oF4M_PqzK13S2RkWYUF3NbZGymci6DCFCAOX_vvGeUMwURzbQ2NwLuOO9MoEPG9xZ1s4-lUkiDlNov6BFBkxJc08WcvdeeRfzKUnMj-EztFaio6_06wb0hvHgu-3UkuZ2op3GbJ7Jwq11eJfdN95MlAKgjKd_Eyy_wjR_uBJl5xs0388fpJlLfTgmfxlpu-rYSsYTaaiXITq4" alt="Promo 12 Superpanchos con Aderezo" class="w-full h-44 object-cover">
+                </div>
+                <h3 class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">Promo 12 Superpanchos</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">12 superpanchos con pan artesanal propio y 1 aderezo de 250 g a elección.</p>
+              </div>
+              <footer class="flex flex-col gap-gutter-sm pt-2 border-t border-light-outline-variant">
+                <div class="flex items-center justify-between gap-gutter-xs">
+                  <span class="font-body text-title-lg text-light-primary tabular-nums" data-design-text-token="title-lg">$15.000</span>
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrAMazyYegtvhun3R5cCkbXGDO-f2E3V5bNzD-Ryyr22MxWC6n6TzUtAWOuqrsgyqkUKwPIot5f49xH7Utv8G2ib9DfcwUnk1Ztb2fm7_XhfToyAA-p4TxkdE9opx5gl8AeULSnCs1Iaxk3CgLtgP67Y0OZWiqUvE_Wg6ur6OMrpRB6ltRczzba8eb16EGvHZhhzOWzONRqLJvUVLctv5z-6JVvgxUg5JV24EdWfqPxEDBReskRaoh-9N1EK" alt="Alma Orders" class="h-4 w-auto object-contain shrink-0">
+                </div>
+                <a href="https://almaorders.com.ar/tienda/allfest" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-primary text-light-on-primary font-body text-label-md hover:bg-light-primary-container transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-body-md" aria-hidden="true">shopping_bag</span>
+                  <span data-design-text-token="label-md">Pedir en Alma Orders</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- Product 7 -->
+            <article data-category="snacks" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="product-card h-full bg-light-surface-container-lowest rounded-md p-gutter-md shadow-sm border border-light-outline-variant flex flex-col justify-between gap-gutter-md hover:border-light-primary transition-colors duration-state-change">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="relative overflow-hidden rounded-sm">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrC-Ylr1fDCbn_CMfEfubugROEKP5o-UmS1tf-25TyMeLMzElRQ03j0I-jMtaM-FluFHA4mrl3zfxRLhbExwqVAwbp8_QK5xFAI-INZjvyeNHGgGrxAHgNw4I9GAPhH7Jwg1vlBFbFlBJeZknQkbQQfnI_wPx480fkMyU4i_2VpZhusPTIwix8tYTeTy4GkNgdRpBsxdZjsirn7N5EAUqHWwKiRC3-7bnBskeczlVm-bR_44C_Tv0Y4x64Zt" alt="Combo x12 Pizzetas Caseras" class="w-full h-44 object-cover">
+                </div>
+                <h3 class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">Combo x12 Pizzetas Caseras</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">12 pizzetas caseras de 13 cm listas para hornear y compartir en casa.</p>
+              </div>
+              <footer class="flex flex-col gap-gutter-sm pt-2 border-t border-light-outline-variant">
+                <div class="flex items-center justify-between gap-gutter-xs">
+                  <span class="font-body text-title-lg text-light-primary tabular-nums" data-design-text-token="title-lg">$4.800</span>
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrAMazyYegtvhun3R5cCkbXGDO-f2E3V5bNzD-Ryyr22MxWC6n6TzUtAWOuqrsgyqkUKwPIot5f49xH7Utv8G2ib9DfcwUnk1Ztb2fm7_XhfToyAA-p4TxkdE9opx5gl8AeULSnCs1Iaxk3CgLtgP67Y0OZWiqUvE_Wg6ur6OMrpRB6ltRczzba8eb16EGvHZhhzOWzONRqLJvUVLctv5z-6JVvgxUg5JV24EdWfqPxEDBReskRaoh-9N1EK" alt="Alma Orders" class="h-4 w-auto object-contain shrink-0">
+                </div>
+                <a href="https://almaorders.com.ar/tienda/allfest" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-primary text-light-on-primary font-body text-label-md hover:bg-light-primary-container transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-body-md" aria-hidden="true">shopping_bag</span>
+                  <span data-design-text-token="label-md">Pedir en Alma Orders</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- Product 8 -->
+            <article data-category="snacks" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="product-card h-full bg-light-surface-container-lowest rounded-md p-gutter-md shadow-sm border border-light-outline-variant flex flex-col justify-between gap-gutter-md hover:border-light-primary transition-colors duration-state-change">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="relative overflow-hidden rounded-sm">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrC-Ylr1fDCbn_CMfEfubugROEKP5o-UmS1tf-25TyMeLMzElRQ03j0I-jMtaM-FluFHA4mrl3zfxRLhbExwqVAwbp8_QK5xFAI-INZjvyeNHGgGrxAHgNw4I9GAPhH7Jwg1vlBFbFlBJeZknQkbQQfnI_wPx480fkMyU4i_2VpZhusPTIwix8tYTeTy4GkNgdRpBsxdZjsirn7N5EAUqHWwKiRC3-7bnBskeczlVm-bR_44C_Tv0Y4x64Zt" alt="Nuggets x 1,5 kg" class="w-full h-44 object-cover">
+                </div>
+                <h3 class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">Nuggets x 1,5 kg</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Paquete familiar de 1,5 kg de nuggets crocantes, además de chizitos y cheddar.</p>
+              </div>
+              <footer class="flex flex-col gap-gutter-sm pt-2 border-t border-light-outline-variant">
+                <div class="flex items-center justify-between gap-gutter-xs">
+                  <span class="font-body text-title-lg text-light-primary tabular-nums" data-design-text-token="title-lg">$12.000</span>
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrAMazyYegtvhun3R5cCkbXGDO-f2E3V5bNzD-Ryyr22MxWC6n6TzUtAWOuqrsgyqkUKwPIot5f49xH7Utv8G2ib9DfcwUnk1Ztb2fm7_XhfToyAA-p4TxkdE9opx5gl8AeULSnCs1Iaxk3CgLtgP67Y0OZWiqUvE_Wg6ur6OMrpRB6ltRczzba8eb16EGvHZhhzOWzONRqLJvUVLctv5z-6JVvgxUg5JV24EdWfqPxEDBReskRaoh-9N1EK" alt="Alma Orders" class="h-4 w-auto object-contain shrink-0">
+                </div>
+                <a href="https://almaorders.com.ar/tienda/allfest" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-primary text-light-on-primary font-body text-label-md hover:bg-light-primary-container transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-body-md" aria-hidden="true">shopping_bag</span>
+                  <span data-design-text-token="label-md">Pedir en Alma Orders</span>
+                </a>
+              </footer>
+            </article>
+
+          </div>
+
+          <div class="flex justify-center pt-gutter-sm">
+            <a href="https://almaorders.com.ar/tienda/allfest" target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-3.5 rounded-full bg-light-primary text-light-on-primary font-body text-label-lg hover:bg-light-primary-container transition-colors duration-state-change ease-state-change shadow-sm">
+              <span data-design-text-token="label-lg">Ver los 38 productos en Alma Orders</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">open_in_new</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- About All Fest + Stats (Foodie 3-column section) -->
+      <section id="nosotros" class="py-12">
+        <div class="max-w-7xl mx-auto px-gutter-lg grid grid-cols-1 lg:grid-cols-12 items-center gap-gutter-xl">
+          <!-- Photo -->
+          <div class="lg:col-span-5 relative rounded-xl overflow-hidden shadow-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrB-PwVyrdHI7ooXmCsYVvZBdSxumdgfnwS-fetqsJG7l8Q2a35Rr-GJU4FagqK7H8wfBJ2M06ag5eH-Ybwzw46KRTOR3p6zclxPLcT-i4U9uH7J5ei8MveXDGITRxp3y2PRM7TEB0izN01e5seLiM7HabAb8XGEM0G5rmx9-NtiaPSoZioRMpA_StzuqYuR_hCuj0CC_PLjBFtP0bHD1URNqjAzzh3rSCKnSh0bjNGQPvkhhEwbD1Ef3ei8GpY" alt="Mesa festiva de All Fest con hamburguesas, panchos y snacks" class="w-full h-80 object-cover">
+            <div class="absolute bottom-4 left-4 bg-light-inverse-surface text-light-inverse-on-surface px-gutter-md py-2 rounded-md shadow-sm">
+              <span class="font-headline text-title-lg" data-design-text-token="title-lg">Panificación Artesanal Propia</span>
+            </div>
+          </div>
+
+          <!-- Story -->
+          <div class="lg:col-span-4 flex flex-col items-start gap-gutter-md">
+            <span class="font-body text-label-lg text-light-primary" data-design-text-token="label-lg">— Sobre All Fest —</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+              Más que combos, armamos tu evento
+            </h2>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Estamos en Av. El Libertador 205, San Rafael, Mendoza. Preparamos combos completos de hamburguesas, súper panchos, pizzetas, snacks Rikitos y aderezos Dánica, Benidorm y Mayodan para cumpleaños, previas y reuniones.
+            </p>
+            <a href="https://www.google.com/maps/place/All+Fest/@-34.6186757,-68.3335707,17z/data=!3m1!4b1!4m6!3m5!1s0x967907fe57f75ccf:0x2deef5a22240999e!8m2!3d-34.6186801!4d-68.3309958!16s%2Fg%2F11vwvljb7z?entry=ttu&amp;g_ep=EgoyMDI2MTIxMy4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-light-primary text-light-on-primary font-body text-label-lg hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">location_on</span>
+              <span data-design-text-token="label-lg">Cómo llegar en Google Maps</span>
+            </a>
+          </div>
+
+          <!-- Stats Card -->
+          <div class="lg:col-span-3 bg-light-surface-container rounded-xl p-gutter-lg flex flex-col gap-gutter-lg border border-light-outline-variant">
+            <div class="flex items-center gap-gutter-md">
+              <div class="w-11 h-11 rounded-full bg-light-surface-container-lowest flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">inventory_2</span>
+              </div>
+              <div>
+                <div class="font-headline text-headline-md text-light-on-surface tabular-nums" data-design-text-token="headline-md">38+</div>
+                <div class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Productos en Alma Orders</div>
+              </div>
+            </div>
+
+            <div class="flex items-center gap-gutter-md">
+              <div class="w-11 h-11 rounded-full bg-light-surface-container-lowest flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">timer</span>
+              </div>
+              <div>
+                <div class="font-headline text-headline-md text-light-on-surface tabular-nums" data-design-text-token="headline-md">10–25 min</div>
+                <div class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Preparación ágil</div>
+              </div>
+            </div>
+
+            <div class="flex items-center gap-gutter-md">
+              <div class="w-11 h-11 rounded-full bg-light-surface-container-lowest flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">schedule</span>
+              </div>
+              <div>
+                <div class="font-headline text-headline-md text-light-on-surface tabular-nums" data-design-text-token="headline-md">Hasta 21:00</div>
+                <div class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Abierto todos los días</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Special Offer Banner (using uploaded All Fest banner + Foodie promo bar) -->
+      <section id="oferta" class="py-8">
+        <div class="max-w-7xl mx-auto px-gutter-lg flex flex-col gap-gutter-lg">
+          <div class="rounded-xl overflow-hidden shadow-md border border-light-outline-variant bg-brand-orange">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCjwWsE2S1-K3FrCNK8f0y7KLBsm5E0e5YSRShvpbx-AGS5jgL5q33mcIcouailkPQaXDXANBFf6_IW6WxeDcb3VSeLqR-LylZaenh7W5JHQsR4ze6cyNXq96ebCKACSFjZLpMYQWS8dSI8UEYZPhT3S3Ds4W5_ZDYKUTmTYH1IMp-p4pi9t-UerePWPCdmwvKnwYHO7gF3f3VfYbiLUwhjGU-eZaCEMrcIg4NWIjXUlNaQL-XNdLCnvVRI" alt="Banner promocional All Fest — Hamburguesas, Panchos, Snacks y Bebidas" class="w-full h-auto object-cover">
+          </div>
+
+          <div class="rounded-xl bg-light-primary text-light-on-primary p-gutter-xl shadow-md flex flex-col md:flex-row items-center justify-between gap-gutter-lg">
+            <div class="flex items-center gap-gutter-md">
+              <div class="w-14 h-14 rounded-full bg-brand-yellow text-light-on-tertiary-container flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">local_fire_department</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <h2 class="font-headline text-headline-md text-light-on-primary" data-design-text-token="headline-md">
+                  ¡Oferta Especial: 36 Superpanchos + Aderezo!
+                </h2>
+                <p class="font-body text-body-md text-light-on-primary-container" data-design-text-token="body-md">
+                  Llevate 36 superpanchos con pan artesanal + 1 aderezo de 250 g a elección por $39.900 (antes $44.900, ¡ahorrás $5.000!).
+                </p>
+              </div>
+            </div>
+
+            <a href="https://almaorders.com.ar/tienda/allfest" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-3.5 rounded-full bg-brand-yellow text-light-on-tertiary-container font-body text-label-lg hover:bg-light-surface-container-lowest transition-colors duration-state-change shrink-0 shadow-sm">
+              <span data-design-text-token="label-lg">¡Quiero la oferta!</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Social, Location & Highlights -->
+      <section id="contacto" class="py-12">
+        <div class="max-w-7xl mx-auto px-gutter-lg flex flex-col gap-gutter-xl">
+          <div class="text-center flex flex-col items-center gap-gutter-sm">
+            <span class="font-body text-label-lg text-light-primary" data-design-text-token="label-lg">— Conectá con All Fest —</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">
+              Pedí online o visitanos en San Rafael
+            </h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+            <a href="https://almaorders.com.ar/tienda/allfest" target="_blank" rel="noopener noreferrer" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full bg-light-surface-container-lowest rounded-md p-gutter-lg shadow-sm border border-light-outline-variant hover:border-light-primary transition-colors duration-state-change flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="inline-flex items-center self-start px-3 py-2 rounded-sm bg-light-surface-container">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrAMazyYegtvhun3R5cCkbXGDO-f2E3V5bNzD-Ryyr22MxWC6n6TzUtAWOuqrsgyqkUKwPIot5f49xH7Utv8G2ib9DfcwUnk1Ztb2fm7_XhfToyAA-p4TxkdE9opx5gl8AeULSnCs1Iaxk3CgLtgP67Y0OZWiqUvE_Wg6ur6OMrpRB6ltRczzba8eb16EGvHZhhzOWzONRqLJvUVLctv5z-6JVvgxUg5JV24EdWfqPxEDBReskRaoh-9N1EK" alt="Alma Orders" class="h-6 w-auto object-contain">
+                </div>
+                <h3 class="font-body text-title-lg text-light-on-surface" data-design-text-token="title-lg">Tienda en Alma Orders</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                  Explorá los 38 productos, armá tu carrito y elegí envío a domicilio o retiro en local.
+                </p>
+              </div>
+              <span class="font-body text-label-lg text-light-primary" data-design-text-token="label-lg">Ir a almaorders.com.ar →</span>
+            </a>
+
+            <a href="https://www.instagram.com/allfest.ok/" target="_blank" rel="noopener noreferrer" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full bg-light-surface-container-lowest rounded-md p-gutter-lg shadow-sm border border-light-outline-variant hover:border-light-primary transition-colors duration-state-change flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="w-11 h-11 rounded-full bg-light-surface-container flex items-center justify-center">
+                  <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">photo_camera</span>
+                </div>
+                <h3 class="font-body text-title-lg text-light-on-surface" data-design-text-token="title-lg">Instagram @allfest.ok</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                  Enterate de las promos de la semana, sorteos y combos nuevos para tus juntadas.
+                </p>
+              </div>
+              <span class="font-body text-label-lg text-light-primary" data-design-text-token="label-lg">Seguir en Instagram →</span>
+            </a>
+
+            <a href="https://www.google.com/maps/place/All+Fest/@-34.6186757,-68.3335707,17z/data=!3m1!4b1!4m6!3m5!1s0x967907fe57f75ccf:0x2deef5a22240999e!8m2!3d-34.6186801!4d-68.3309958!16s%2Fg%2F11vwvljb7z?entry=ttu&amp;g_ep=EgoyMDI2MTIxMy4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full bg-light-surface-container-lowest rounded-md p-gutter-lg shadow-sm border border-light-outline-variant hover:border-light-primary transition-colors duration-state-change flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="w-11 h-11 rounded-full bg-light-surface-container flex items-center justify-center">
+                  <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">pin_drop</span>
+                </div>
+                <h3 class="font-body text-title-lg text-light-on-surface" data-design-text-token="title-lg">Av. El Libertador 205</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                  San Rafael, Mendoza · Abierto hasta las 21:00. Consultas por WhatsApp al 260 466-1073.
+                </p>
+              </div>
+              <span class="font-body text-label-lg text-light-primary" data-design-text-token="label-lg">Abrir en Google Maps →</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Comprehensive Footer with Contact, Embedded Google Maps & Customer Reviews -->
+    <footer class="bg-light-inverse-surface text-light-inverse-on-surface pt-14 pb-10 mt-gutter-xl">
+      <div class="max-w-7xl mx-auto px-gutter-lg flex flex-col gap-gutter-xl">
+
+        <!-- 3-Column Footer Grid -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+          <!-- Column 1: Brand, WhatsApp, Email & Alma Orders -->
+          <div class="lg:col-span-4 flex flex-col gap-gutter-md">
+            <div class="flex items-center gap-gutter-md">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBFMY5xkMjiiHxWP6AV2MlDMvf-PaVe7LCHeq4dQySkkGLJQoSI2Q4x14t9hN_jX_DZsQsGV34tuYu2SqwbCqJcbCcQWu0GGNN19t-WSyezIA68I-e0jy4ns7CVfET9iq2U1ObuQvbl1YEwK46x1fpCiRJ9VfbCFJJ5jWk74VWEw5ieOxPyJqihGyBMN3PnNn4P1dLEkOIEDbdWOTE6Z6M_Rgi5Xg5x0RLInUmBK_dOWPerIGjLnIkPn6k" alt="Logo All Fest" class="w-14 h-14 rounded-full object-cover border-2 border-brand-yellow shrink-0">
+              <div>
+                <div class="font-headline text-headline-md text-brand-yellow" data-design-text-token="headline-md">ALL FEST</div>
+                <p class="font-body text-label-md text-light-inverse-on-surface" data-design-text-token="label-md">Promos para vos · San Rafael</p>
+              </div>
+            </div>
+
+            <p class="font-body text-body-md text-light-inverse-on-surface text-pretty" data-design-text-token="body-md">
+              Hamburguesas, súper panchos, pizzetas, snacks y panificación artesanal propia en Av. El Libertador 205, San Rafael, Mendoza.
+            </p>
+
+            <div class="flex flex-col gap-gutter-sm pt-1">
+              <a href="https://wa.me/5492604661073?text=Hola%20All%20Fest!%20Quiero%20hacer%20una%20consulta" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-sm font-body text-body-md text-light-inverse-on-surface hover:text-brand-yellow transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-md text-brand-green" aria-hidden="true">chat</span>
+                <span data-design-text-token="body-md">WhatsApp: +54 9 260 466-1073</span>
+              </a>
+
+              <a href="mailto:fiestissima.sanrafael@yahoo.com" class="inline-flex items-center gap-gutter-sm font-body text-body-md text-light-inverse-on-surface hover:text-brand-yellow transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-md text-brand-yellow" aria-hidden="true">mail</span>
+                <span data-design-text-token="body-md">fiestissima.sanrafael@yahoo.com</span>
+              </a>
+
+              <a href="https://www.instagram.com/allfest.ok/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-sm font-body text-body-md text-light-inverse-on-surface hover:text-brand-yellow transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-md text-brand-orange" aria-hidden="true">photo_camera</span>
+                <span data-design-text-token="body-md">Instagram @allfest.ok</span>
+              </a>
+            </div>
+
+            <div class="pt-2">
+              <a href="https://almaorders.com.ar/tienda/allfest" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-sm px-gutter-md py-2 rounded-full bg-light-surface-container-lowest text-light-on-surface font-body text-label-md hover:bg-brand-yellow transition-colors duration-state-change shadow-sm">
+                <span data-design-text-token="label-md">Impulsado por</span>
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAMazyYegtvhun3R5cCkbXGDO-f2E3V5bNzD-Ryyr22MxWC6n6TzUtAWOuqrsgyqkUKwPIot5f49xH7Utv8G2ib9DfcwUnk1Ztb2fm7_XhfToyAA-p4TxkdE9opx5gl8AeULSnCs1Iaxk3CgLtgP67Y0OZWiqUvE_Wg6ur6OMrpRB6ltRczzba8eb16EGvHZhhzOWzONRqLJvUVLctv5z-6JVvgxUg5JV24EdWfqPxEDBReskRaoh-9N1EK" alt="Alma Orders" class="h-5 w-auto object-contain">
+              </a>
+            </div>
+          </div>
+
+          <!-- Column 2: Embedded Google Maps Location -->
+          <div class="lg:col-span-4 flex flex-col gap-gutter-sm">
+            <h3 class="font-headline text-headline-md text-brand-yellow" data-design-text-token="headline-md">Dónde Estamos</h3>
+            <p class="font-body text-label-md text-light-inverse-on-surface" data-design-text-token="label-md">
+              Av. El Libertador 205, M5600 San Rafael, Mendoza · Abierto hasta las 21:00
+            </p>
+            <div class="rounded-md overflow-hidden border border-light-outline bg-light-surface-container-low">
+              <iframe title="Ubicación de All Fest en Google Maps" src="https://maps.google.com/maps?q=-34.6186801,-68.3309958&amp;z=16&amp;output=embed" class="w-full h-56 border-0" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+            <a href="https://www.google.com/maps/place/All+Fest/@-34.6186757,-68.3335707,17z/data=!3m1!4b1!4m6!3m5!1s0x967907fe57f75ccf:0x2deef5a22240999e!8m2!3d-34.6186801!4d-68.3309958!16s%2Fg%2F11vwvljb7z?entry=ttu&amp;g_ep=EgoyMDI2MTIxMy4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-body text-label-md text-brand-yellow hover:underline">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">open_in_new</span>
+              <span data-design-text-token="label-md">Abrir ubicación en Google Maps</span>
+            </a>
+          </div>
+
+          <!-- Column 3: Leave a Review Section -->
+          <div class="lg:col-span-4 flex flex-col gap-gutter-sm bg-light-surface-container-lowest text-light-on-surface rounded-md p-gutter-lg shadow-sm">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <h3 class="font-headline text-headline-md text-light-primary" data-design-text-token="headline-md">Dejá tu Reseña</h3>
+              <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-brand-yellow text-light-on-tertiary-container font-body text-label-sm" data-design-text-token="label-sm">
+                <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                <span>Tu opinión</span>
+              </span>
+            </div>
+
+            <form id="review-form" class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center gap-gutter-xs" role="group" aria-label="Calificación con estrellas">
+                <button type="button" data-rating="1" class="star-btn text-brand-orange cursor-pointer" aria-label="1 estrella">
+                  <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                </button>
+                <button type="button" data-rating="2" class="star-btn text-brand-orange cursor-pointer" aria-label="2 estrellas">
+                  <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                </button>
+                <button type="button" data-rating="3" class="star-btn text-brand-orange cursor-pointer" aria-label="3 estrellas">
+                  <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                </button>
+                <button type="button" data-rating="4" class="star-btn text-brand-orange cursor-pointer" aria-label="4 estrellas">
+                  <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                </button>
+                <button type="button" data-rating="5" class="star-btn text-brand-orange cursor-pointer" aria-label="5 estrellas">
+                  <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                </button>
+                <span id="rating-label" class="font-body text-label-md text-light-on-surface-variant ml-1" data-design-text-token="label-md">5 de 5</span>
+              </div>
+
+              <input id="reviewer-name" type="text" required placeholder="Tu nombre" aria-label="Tu nombre" class="w-full rounded-sm border border-light-outline-variant bg-light-surface text-light-on-surface font-body text-body-md px-3 py-2 focus:border-light-primary focus:ring-0">
+
+              <textarea id="reviewer-comment" rows="2" required placeholder="Contanos qué combo probaste..." aria-label="Tu comentario" class="w-full rounded-sm border border-light-outline-variant bg-light-surface text-light-on-surface font-body text-body-md px-3 py-2 focus:border-light-primary focus:ring-0"></textarea>
+
+              <button type="submit" class="w-full inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2.5 rounded-full bg-light-primary text-light-on-primary font-body text-label-lg hover:bg-light-primary-container transition-colors duration-state-change cursor-pointer">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">rate_review</span>
+                <span data-design-text-token="label-lg">Enviar reseña</span>
+              </button>
+            </form>
+
+            <div id="reviews-list" class="flex flex-col gap-gutter-xs pt-2 border-t border-light-outline-variant">
+              <div class="flex items-start justify-between gap-gutter-xs">
+                <p class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">
+                  &#34;El combo de 36 superpanchos nos salvó el cumple. ¡Pan súper fresco!&#34; — <strong class="text-light-on-surface">Lucía M.</strong>
+                </p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Bottom Bar -->
+        <div class="pt-gutter-lg border-t border-light-outline flex flex-col sm:flex-row items-center justify-between gap-gutter-sm">
+          <p class="font-body text-label-md text-light-inverse-on-surface" data-design-text-token="label-md">
+            © 2026 All Fest — San Rafael, Mendoza. Pedidos online a través de Alma Orders.
+          </p>
+          <a href="https://almaorders.com.ar/tienda/allfest" target="_blank" rel="noopener noreferrer" class="font-body text-label-md text-brand-yellow hover:underline" data-design-text-token="label-md">
+            almaorders.com.ar/tienda/allfest
+          </a>
+        </div>
+
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      const tabs = document.querySelectorAll('.filter-tab');
+      const cards = document.querySelectorAll('.product-card');
+      tabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          const filter = tab.getAttribute('data-filter');
+          tabs.forEach(function (t) {
+            t.setAttribute('aria-pressed', 'false');
+            t.classList.remove('bg-light-primary', 'text-light-on-primary');
+            t.classList.add('bg-light-surface-container', 'text-light-on-surface-variant');
+          });
+          tab.setAttribute('aria-pressed', 'true');
+          tab.classList.remove('bg-light-surface-container', 'text-light-on-surface-variant');
+          tab.classList.add('bg-light-primary', 'text-light-on-primary');
+
+          cards.forEach(function (card) {
+            const cats = (card.getAttribute('data-category') || '').split(' ');
+            if (filter === 'all' || cats.indexOf(filter) !== -1) {
+              card.hidden = false;
+            } else {
+              card.hidden = true;
+            }
+          });
+        });
+      });
+
+      let selectedRating = 5;
+      const starBtns = document.querySelectorAll('.star-btn');
+      const ratingLabel = document.getElementById('rating-label');
+      const reviewForm = document.getElementById('review-form');
+      const reviewsList = document.getElementById('reviews-list');
+
+      starBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          selectedRating = Number(btn.getAttribute('data-rating') || 5);
+          if (ratingLabel) ratingLabel.textContent = selectedRating + ' de 5';
+          starBtns.forEach(function (b) {
+            const r = Number(b.getAttribute('data-rating') || 0);
+            const icon = b.querySelector('.material-symbols-outlined');
+            if (icon) {
+              icon.style.fontVariationSettings = r <= selectedRating ? "'FILL' 1" : "'FILL' 0";
+            }
+          });
+        });
+      });
+
+      if (reviewForm && reviewsList) {
+        reviewForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          const nameInput = document.getElementById('reviewer-name');
+          const commentInput = document.getElementById('reviewer-comment');
+          const name = nameInput ? nameInput.value.trim() : '';
+          const comment = commentInput ? commentInput.value.trim() : '';
+          if (!name || !comment) return;
+
+          const item = document.createElement('p');
+          item.className = 'font-body text-label-md text-light-on-surface-variant';
+          item.setAttribute('data-design-text-token', 'label-md');
+          item.textContent = '★'.repeat(selectedRating) + ' "' + comment + '" — ' + name;
+          reviewsList.prepend(item);
+          reviewForm.reset();
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

@@ -1,0 +1,22 @@
+{
+  "name": "allfest-web",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Sitio oficial de All Fest (San Rafael, Mendoza) con backend serverless: catálogo, reseñas y estado de atención.",
+  "scripts": {
+    "build": "tailwindcss -i ./src/app.css -o ./public/styles.css --minify",
+    "dev": "node server.js",
+    "dev:css": "tailwindcss -i ./src/app.css -o ./public/styles.css --watch",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "pg": "^8.13.0"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.17"
+  },
+  "engines": {
+    "node": "22.x"
+  }
+}
