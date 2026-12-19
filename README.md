@@ -5,7 +5,7 @@ Sitio web de **All Fest** (San Rafael, Mendoza) con backend serverless. El catá
 ## Qué incluye
 
 - **Frontend** (`public/`): landing rediseñada a partir del diseño de Stitch, con efectos adaptados de la carpeta de referencia (navbar glass, brillo en links, borde eléctrico animado en hero y oferta, hover de imágenes, botón de menú móvil tipo toggle con LED, aparición al hacer scroll).
-- **Catálogo real**: 40 productos con precios, fotos, descuentos y categorías tomados de la tienda de Alma Orders (`/tienda/allfest`).
+- **Catálogo real**: 40 productos con fotos, categorías y descuentos tomados de la tienda de Alma Orders (`/tienda/allfest`). Sin precios en la página: cada tarjeta lleva a la ficha del producto en Alma Orders (`https://almaorders.com.ar/producto/<id>`), donde está el precio actualizado.
 - **Reseñas**: el botón del pie lleva a la ficha de All Fest en Google Maps para dejar una reseña ahí. La API `/api/reviews` sigue disponible (Postgres en producción o `data/reviews.json` en local) por si se quiere reactivar el formulario propio.
 - **Estado de atención**: se calcula en vivo con el horario real (lun a sáb, 9–13 y 16:45–21 hs; domingo cerrado) en zona `America/Argentina/Mendoza`.
 - **Oferta destacada**: el banner de oferta y los contadores se completan con los datos del catálogo.
@@ -87,4 +87,4 @@ git push -u origin main
 
 ## Actualizar catálogo y oferta
 
-Los productos y horarios están en `api/_data/products.json` y `api/_data/store.json`. Si cambian precios, productos u horarios en Alma Orders, se actualizan esos archivos (o se vuelve a leer la API pública de Alma Orders) y se hace commit + push.
+Los productos y horarios están en `api/_data/products.json` y `api/_data/store.json`. Si cambian productos, descuentos u horarios en Alma Orders, se actualizan esos archivos (o se vuelve a leer la API pública de Alma Orders) y se hace commit + push. La página no muestra precios, así que no hace falta tocarla cuando cambian. El enlace a cada producto se arma con su `id` de Alma Orders (`/api/products` devuelve `productUrl`).

@@ -5,8 +5,6 @@
   const $ = (sel, root = document) => root.querySelector(sel);
   const $$ = (sel, root = document) => Array.from(root.querySelectorAll(sel));
 
-  const ARS = new Intl.NumberFormat('es-AR', { style: 'currency', currency: 'ARS', maximumFractionDigits: 0 });
-  const formatARS = (value) => ARS.format(Number(value) || 0).replace(/[\s\u00a0]/g, '');
   const escapeHtml = (value) =>
     String(value ?? '').replace(/[&<>"']/g, (ch) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]));
 
@@ -139,38 +137,26 @@
   /* ---------------------------------- Catálogo ---------------------------------- */
 
   function productCard(product) {
-    const discount = product.originalPrice && product.discount ? Math.round(product.discount) : null;
-    const badge = discount
-      ? `<span class="absolute top-2 left-2 z-10 px-2.5 py-0.5 rounded-full bg-brand-yellow text-light-on-tertiary-container font-body text-label-sm tabular-nums shadow-sm">-${discount}%</span>`
-      : '';
-    const oldPrice = product.originalPrice
-      ? `<span class="font-body text-label-md text-light-outline line-through tabular-nums">${formatARS(product.originalPrice)}</span>`
-      : '';
+    const productUrl = product.productUrl || `${state.storeUrl}/producto/${encodeURIComponent(product.id || '')}`;
 
     return `
-      <article class="product-card reveal h-full bg-light-surface-container-lowest rounded-md p-gutter-md shadow-sm border border-light-outline-variant flex flex-col justify-between gap-gutter-md hover:border-light-primary" data-category="${escapeHtml(product.category || '')}">
+      <article class="product-card reveal h-full bg-light-surface-container-lowest rounded-md p-gutter-md shadow-sm border border-light-outline-variant flex flex-col justify-between gap-3 hover:border-light-primary" data-category="${escapeHtml(product.category || '')}">
         <div class="flex flex-col gap-gutter-sm">
-          <div class="media-hover h-44 bg-white">
-            <img src="${escapeHtml(product.image)}" alt="${escapeHtml(product.name)}" width="640" height="800" loading="lazy" decoding="async" class="w-full h-44 object-contain">
-            ${badge}
+          <div class="media-hover h-40 bg-white">
+            <img src="${escapeHtml(product.image)}" alt="${escapeHtml(product.name)}" width="640" height="800" loading="lazy" decoding="async" class="w-full h-40 object-contain">
             <div class="media-overlay">
-              <span class="media-caption"><span class="material-symbols-outlined text-body-md" aria-hidden="true">shopping_bag</span> Pedir en Alma Orders</span>
+              <span class="media-caption"><span class="material-symbols-outlined text-body-md" aria-hidden="true">shopping_bag</span> Ver en Alma Orders</span>
             </div>
           </div>
           <h3 class="font-body text-title-md text-light-on-surface line-clamp-2">${escapeHtml(product.name)}</h3>
           <p class="font-body text-body-md text-light-on-surface-variant line-clamp-3">${escapeHtml(product.description)}</p>
         </div>
-        <footer class="flex flex-col gap-gutter-sm pt-2 border-t border-light-outline-variant">
-          <div class="flex items-center justify-between gap-gutter-xs">
-            <div class="flex items-baseline gap-gutter-xs">
-              <span class="font-body text-title-lg text-light-primary tabular-nums">${formatARS(product.price)}</span>
-              ${oldPrice}
-            </div>
-            <img src="/images/alma-orders.png" alt="Alma Orders" width="90" height="24" loading="lazy" class="h-4 w-auto object-contain shrink-0">
-          </div>
-          <a href="${escapeHtml(state.storeUrl)}" target="_blank" rel="noopener noreferrer" class="btn-shine w-full inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-primary text-light-on-primary font-body text-label-md hover:bg-light-primary-container transition-colors duration-state-change">
-            <span class="material-symbols-outlined text-body-md" aria-hidden="true">shopping_bag</span>
-            <span>Pedir en Alma Orders</span>
+        <footer>
+          <a href="${escapeHtml(productUrl)}" target="_blank" rel="noopener noreferrer" aria-label="Pedir ${escapeHtml(product.name)} en Alma Orders" class="btn-shine w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2 rounded-full bg-light-primary text-light-on-primary font-body text-label-md hover:bg-light-primary-container transition-colors duration-state-change">
+            <span>Pedir en</span>
+            <span class="inline-flex items-center px-2 py-1 rounded-full bg-white shadow-sm">
+              <img src="/images/alma-orders.png" alt="Alma Orders" width="90" height="24" loading="lazy" class="h-4 w-auto object-contain">
+            </span>
           </a>
         </footer>
       </article>`;
@@ -229,14 +215,10 @@
       const descEl = $('#offer-desc');
       if (descEl) {
         const desc = String(offer.description || '').replace(/[.\s]+$/, '');
-        let text = `Llevate ${desc} por ${formatARS(offer.price)}`;
-        if (offer.originalPrice) {
-          text += ` (antes ${formatARS(offer.originalPrice)}, ¡ahorrás ${formatARS(offer.originalPrice - offer.price)}!)`;
-        } else {
-          text += '.';
-        }
-        descEl.textContent = text;
+        descEl.textContent = desc ? `Llevate ${desc}.` : '';
       }
+      const linkEl = $('#offer-link');
+      if (linkEl && offer.productUrl) linkEl.href = offer.productUrl;
     }
   }
 
@@ -261,7 +243,7 @@
       state.categories = data.categories || state.categories;
       state.products = Array.isArray(data.products) ? data.products : [];
       state.totalProducts = Number(data.totalProducts) || state.products.length;
-      if (data.storeUrl) state.storeUrl = data.storeUrl;
+      if (data.storeUrl) state.storeUrl = String(data.storeUrl).replace(/\/+$/, '');
 
       renderTabs();
       renderProducts();

@@ -20,6 +20,9 @@ export default function handler(req, res) {
   if (featured) items = items.filter((p) => p.featured);
   if (category !== 'all') items = items.filter((p) => p.categories.includes(category));
 
+  const productBase = `${new URL(store.storeUrl).origin}/producto/`;
+  const withUrl = (p) => ({ ...p, productUrl: `${productBase}${encodeURIComponent(p.id)}` });
+
   return json(
     res,
     200,
@@ -30,7 +33,7 @@ export default function handler(req, res) {
         ...c,
         count: c.id === 'all' ? products.length : products.filter((p) => p.categories.includes(c.id)).length,
       })),
-      products: items,
+      products: items.map(withUrl),
       total: items.length,
       totalProducts: products.length,
       storeUrl: store.storeUrl,
