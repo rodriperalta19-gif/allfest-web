@@ -75,15 +75,16 @@ git push -u origin main
    - Si no conectás la base, el sitio igual funciona: las reseñas vuelven a modo lectura (se muestra la reseña inicial y el formulario avisa que no está disponible).
 5. **Deploy**. Cada `git push` a `main` vuelve a publicar solo.
 
-## Conectar tu dominio
+## Conectar tu dominio (comprado en NIC Argentina)
 
-1. En el proyecto de Vercel: **Settings → Domains → Add** y escribí tu dominio (por ejemplo `allfest.com.ar` y `www.allfest.com.ar`).
-2. Vercel te muestra los registros DNS exactos que tenés que crear. Copialos en el panel de tu proveedor de dominio (donde compraste el dominio), sección **DNS**:
-   - Un registro **A** para el dominio sin `www` apuntando a la IP que te indique Vercel.
-   - Un registro **CNAME** para `www` apuntando a `cname.vercel-dns.com` (o el valor que muestre Vercel).
-   - Si te lo ofrece, también podés usar los **nameservers** de Vercel (`ns1.vercel-dns.com` y `ns2.vercel-dns.com`) en tu registrador.
-3. Esperá la verificación (de minutos a algunas horas). Vercel emite el certificado HTTPS solo.
-4. Verificá que `https://tu-dominio` cargue el sitio y que `/api/health` responda `"storage":"postgres"`.
+NIC no tiene panel de registros A/CNAME: el dominio se conecta delegando los DNS a Vercel.
+
+1. En el proyecto de Vercel: **Settings → Domains → Add** y escribí tu dominio (por ejemplo `allfest.com.ar`). Repetí con `www.allfest.com.ar` si lo querés también.
+2. Vercel te dice qué falta. Elegí la opción de **nameservers** (servidores DNS): `ns1.vercel-dns.com` y `ns2.vercel-dns.com`.
+3. En NIC (nic.ar): **Ingreso** con CUIT/CUIL y Clave Fiscal, o ID y contraseña → **NICar - Registros, Renovaciones y Otras Operaciones → Iniciar Trámite** → elegí el dominio → **Delegar** → **Agregar una nueva delegación**.
+4. Cargá `ns1.vercel-dns.com`, guardá, y agregá `ns2.vercel-dns.com`. Presioná **Ejecutar Cambios**.
+5. Esperá la verificación (de minutos a algunas horas; NIC suele activarlo en el día). Vercel emite el certificado HTTPS solo.
+6. Verificá que `https://tu-dominio` cargue el sitio y que `/api/health` responda `"ok":true`.
 
 ## Actualizar catálogo y oferta
 
