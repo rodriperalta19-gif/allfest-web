@@ -4,9 +4,9 @@ Sitio web de **All Fest** (San Rafael, Mendoza) con backend serverless. El catá
 
 ## Qué incluye
 
-- **Frontend** (`public/`): landing rediseñada a partir del diseño de Stitch, con efectos adaptados de la carpeta de referencia (navbar glass, brillo en links, borde eléctrico animado en hero y oferta, hover de imágenes, botón de menú móvil tipo toggle con LED, botón de envío de reseña con barra de progreso, aparición al hacer scroll).
+- **Frontend** (`public/`): landing rediseñada a partir del diseño de Stitch, con efectos adaptados de la carpeta de referencia (navbar glass, brillo en links, borde eléctrico animado en hero y oferta, hover de imágenes, botón de menú móvil tipo toggle con LED, aparición al hacer scroll).
 - **Catálogo real**: 40 productos con precios, fotos, descuentos y categorías tomados de la tienda de Alma Orders (`/tienda/allfest`).
-- **Reseñas**: se leen y guardan en la base de datos (Postgres) en producción, o en `data/reviews.json` en desarrollo local.
+- **Reseñas**: el botón del pie lleva a la ficha de All Fest en Google Maps para dejar una reseña ahí. La API `/api/reviews` sigue disponible (Postgres en producción o `data/reviews.json` en local) por si se quiere reactivar el formulario propio.
 - **Estado de atención**: se calcula en vivo con el horario real (lun a sáb, 9–13 y 16:45–21 hs; domingo cerrado) en zona `America/Argentina/Mendoza`.
 - **Oferta destacada**: el banner de oferta y los contadores se completan con los datos del catálogo.
 
@@ -17,7 +17,7 @@ api/                 Funciones serverless (Vercel)
   _data/             products.json (catálogo) y store.json (datos del local)
   _lib/              http.js, catalog.js, reviews.js (Postgres + archivo local)
   products.js        GET  /api/products?category=promos|burgers|panchos|snacks|aderezos
-  reviews.js         GET/POST /api/reviews
+  reviews.js         GET/POST /api/reviews (disponible; el sitio hoy enlaza a Google Maps)
   status.js          GET  /api/status
   health.js          GET  /api/health
 data/reviews.json    Reseñas en desarrollo local (se crea/actualiza solo)
@@ -68,7 +68,7 @@ git push -u origin main
 1. Entrá a [vercel.com](https://vercel.com) e iniciá sesión con GitHub.
 2. **Add New → Project** y elegí el repositorio `allfest-web`.
 3. Vercel lee `vercel.json`: comando de build `npm run build`, salida `public`. No cambies el framework (dejá **Other**).
-4. **Base de datos para las reseñas** (necesaria para que se guarden en producción):
+4. **Base de datos (opcional)**: hoy las reseñas se dejan en Google Maps y no se necesita base. Solo hace falta si se reactiva el formulario propio:
    - En el proyecto de Vercel: pestaña **Storage → Create / Neon (Postgres)** con el plan gratuito.
    - Conectala al proyecto. Vercel agrega sola la variable `DATABASE_URL` (o `POSTGRES_URL`).
    - No hace falta crear tablas: la API crea `site_reviews` y carga la primera reseña la primera vez que se usa.

@@ -509,56 +509,35 @@
           <!-- Column 3: Reviews -->
           <div class="lg:col-span-4 flex flex-col gap-gutter-sm bg-light-surface-container-lowest text-light-on-surface rounded-md p-gutter-lg shadow-sm">
             <div class="flex items-center justify-between gap-gutter-sm">
-              <h3 class="font-headline text-headline-md text-light-primary">Dejá tu Reseña</h3>
+              <h3 class="font-headline text-headline-md text-light-primary">Dejá tu Reseña en Google</h3>
               <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-brand-yellow text-light-on-tertiary-container font-body text-label-sm">
                 <span class="material-symbols-outlined text-body-md" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span>
                 <span>Tu opinión</span>
               </span>
             </div>
 
-            <form id="review-form" class="flex flex-col gap-gutter-sm" novalidate>
-              <div class="flex items-center gap-gutter-xs" role="group" aria-label="Calificación con estrellas">
-                <button type="button" data-rating="1" class="star-btn text-brand-orange cursor-pointer" aria-label="1 estrella">
-                  <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: 'FILL' 1;">star</span>
-                </button>
-                <button type="button" data-rating="2" class="star-btn text-brand-orange cursor-pointer" aria-label="2 estrellas">
-                  <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: 'FILL' 1;">star</span>
-                </button>
-                <button type="button" data-rating="3" class="star-btn text-brand-orange cursor-pointer" aria-label="3 estrellas">
-                  <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: 'FILL' 1;">star</span>
-                </button>
-                <button type="button" data-rating="4" class="star-btn text-brand-orange cursor-pointer" aria-label="4 estrellas">
-                  <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: 'FILL' 1;">star</span>
-                </button>
-                <button type="button" data-rating="5" class="star-btn text-brand-orange cursor-pointer" aria-label="5 estrellas">
-                  <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: 'FILL' 1;">star</span>
-                </button>
-                <span id="rating-label" class="font-body text-label-md text-light-on-surface-variant ml-1">5 de 5</span>
-              </div>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              ¿Probaste nuestros combos? Contanos tu experiencia en Google Maps. Tu opinión ayuda a que más gente conozca All Fest.
+            </p>
 
-              <input id="reviewer-name" name="name" type="text" required minlength="2" maxlength="40" autocomplete="name" placeholder="Tu nombre" aria-label="Tu nombre" class="w-full rounded-sm border border-light-outline-variant bg-light-surface text-light-on-surface font-body text-body-md px-3 py-2 focus:border-light-primary focus:outline-none focus:ring-2 focus:ring-brand-orange/40">
-
-              <textarea id="reviewer-comment" name="comment" rows="2" required minlength="4" maxlength="280" placeholder="Contanos qué combo probaste..." aria-label="Tu comentario" class="w-full rounded-sm border border-light-outline-variant bg-light-surface text-light-on-surface font-body text-body-md px-3 py-2 focus:border-light-primary focus:outline-none focus:ring-2 focus:ring-brand-orange/40"></textarea>
-
-              <!-- Honeypot anti-spam (oculto para personas) -->
-              <div class="hidden" aria-hidden="true">
-                <label for="review-website">No completar este campo</label>
-                <input id="review-website" name="website" type="text" tabindex="-1" autocomplete="off">
-              </div>
-
-              <p id="review-message" class="hidden font-body text-label-md text-light-error" role="alert"></p>
-
-              <button type="submit" id="review-submit" class="review-submit w-full inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2.5 rounded-full bg-light-primary text-light-on-primary font-body text-label-lg cursor-pointer">
-                <span class="submit-fill" aria-hidden="true"></span>
-                <span id="submit-icon" class="material-symbols-outlined text-title-md submit-icon" aria-hidden="true">rate_review</span>
-                <span id="submit-label">Enviar reseña</span>
-              </button>
-            </form>
-
-            <div class="flex flex-col gap-gutter-sm pt-2 border-t border-light-outline-variant">
-              <div id="reviews-summary" class="flex items-center gap-1 font-body text-label-md text-light-on-surface-variant">Cargando reseñas…</div>
-              <div id="reviews-list" class="flex flex-col gap-gutter-sm" aria-live="polite"></div>
+            <div class="flex items-center gap-gutter-xs text-brand-orange" aria-hidden="true">
+              <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+              <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+              <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+              <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+              <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+              <span class="font-body text-label-md text-light-on-surface-variant ml-1">5 estrellas en Google</span>
             </div>
+
+            <a href="https://www.google.com/maps/place/All+Fest/@-34.6186757,-68.3335707,17z/data=!3m1!4b1!4m6!3m5!1s0x967907fe57f75ccf:0x2deef5a22240999e!8m2!3d-34.6186801!4d-68.3309958!16s%2Fg%2F11vwvljb7z?entry=ttu" target="_blank" rel="noopener noreferrer" class="btn-shine btn-lift w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-light-primary text-light-on-primary font-body text-label-lg hover:bg-light-primary-container shadow-sm">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">rate_review</span>
+              <span>Dejá tu reseña en Google Maps</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">open_in_new</span>
+            </a>
+
+            <p class="font-body text-label-md text-light-outline">
+              Abre la ficha de All Fest en Google Maps. Ahí tocá "Escribir una reseña" para dejar tu opinión.
+            </p>
           </div>
 
         </div>
