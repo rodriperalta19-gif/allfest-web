@@ -10,9 +10,6 @@
     "dev:css": "tailwindcss -i ./src/app.css -o ./public/styles.css --watch",
     "start": "node scripts/dev-server.mjs"
   },
-  "dependencies": {
-    "pg": "^8.13.0"
-  },
   "devDependencies": {
     "tailwindcss": "^3.4.17"
   },

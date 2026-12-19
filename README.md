@@ -6,7 +6,7 @@ Sitio web de **All Fest** (San Rafael, Mendoza) con backend serverless. El catá
 
 - **Frontend** (`public/`): landing rediseñada a partir del diseño de Stitch, con efectos adaptados de la carpeta de referencia (navbar glass, brillo en links, borde eléctrico animado en hero y oferta, hover de imágenes, botón de menú móvil tipo toggle con LED, aparición al hacer scroll).
 - **Catálogo real**: 40 productos con fotos, categorías y descuentos tomados de la tienda de Alma Orders (`/tienda/allfest`). Sin precios en la página: cada tarjeta lleva a la ficha del producto en Alma Orders (`https://almaorders.com.ar/producto/<id>`), donde está el precio actualizado.
-- **Reseñas**: el botón del pie lleva a la ficha de All Fest en Google Maps para dejar una reseña ahí. La API `/api/reviews` sigue disponible (Postgres en producción o `data/reviews.json` en local) por si se quiere reactivar el formulario propio.
+- **Reseñas**: el botón del pie lleva a la ficha de All Fest en Google Maps para dejar una reseña ahí. La API `/api/reviews` sigue disponible (archivo `data/reviews.json` en local) por si se quiere reactivar el formulario propio, sin base de datos.
 - **Estado de atención**: se calcula en vivo con el horario real (lun a sáb, 9–13 y 16:45–21 hs; domingo cerrado) en zona `America/Argentina/Mendoza`.
 - **Oferta destacada**: el banner de oferta y los contadores se completan con los datos del catálogo.
 
@@ -15,7 +15,7 @@ Sitio web de **All Fest** (San Rafael, Mendoza) con backend serverless. El catá
 ```
 api/                 Funciones serverless (Vercel)
   _data/             products.json (catálogo) y store.json (datos del local)
-  _lib/              http.js, catalog.js, reviews.js (Postgres + archivo local)
+  _lib/              http.js, catalog.js, reviews.js (archivo local)
   products.js        GET  /api/products?category=promos|burgers|panchos|snacks|aderezos
   reviews.js         GET/POST /api/reviews (disponible; el sitio hoy enlaza a Google Maps)
   status.js          GET  /api/status
@@ -39,13 +39,12 @@ npm run dev          # http://127.0.0.1:3000
 
 - Si cambiás estilos en `src/app.css` o clases en `public/`, regenerá el CSS con `npm run build` (o `npm run dev:css` para que se recompile solo).
 - En local las reseñas se guardan en `data/reviews.json` (sin base de datos).
-- Para probar con Postgres en local, copiá `.env.example` a `.env`, completá `DATABASE_URL` y cargala en tu terminal antes de `npm run dev`.
 
 ## API
 
 | Método | Ruta | Descripción |
 | --- | --- | --- |
-| GET | `/api/health` | Estado del servicio y del almacenamiento (`file`, `postgres` o `read-only`). |
+| GET | `/api/health` | Estado del servicio y del almacenamiento (`file` o `read-only`). |
 | GET | `/api/products?category=promos` | Catálogo filtrado. Categorías: `all`, `promos`, `burgers`, `panchos`, `snacks`, `aderezos`. Acepta `featured=1`. |
 | GET | `/api/status` | Abierto/cerrado ahora, próximo horario y cronograma semanal. |
 | GET | `/api/reviews` | Reseñas aprobadas, promedio y total. |
@@ -68,12 +67,7 @@ git push -u origin main
 1. Entrá a [vercel.com](https://vercel.com) e iniciá sesión con GitHub.
 2. **Add New → Project** y elegí el repositorio `allfest-web`.
 3. Vercel lee `vercel.json`: comando de build `npm run build`, salida `public`. No cambies el framework (dejá **Other**).
-4. **Base de datos (opcional)**: hoy las reseñas se dejan en Google Maps y no se necesita base. Solo hace falta si se reactiva el formulario propio:
-   - En el proyecto de Vercel: pestaña **Storage → Create / Neon (Postgres)** con el plan gratuito.
-   - Conectala al proyecto. Vercel agrega sola la variable `DATABASE_URL` (o `POSTGRES_URL`).
-   - No hace falta crear tablas: la API crea `site_reviews` y carga la primera reseña la primera vez que se usa.
-   - Si no conectás la base, el sitio igual funciona: las reseñas vuelven a modo lectura (se muestra la reseña inicial y el formulario avisa que no está disponible).
-5. **Deploy**. Cada `git push` a `main` vuelve a publicar solo.
+4. **Deploy**. Cada `git push` a `main` vuelve a publicar solo.
 
 ## Conectar tu dominio (comprado en NIC Argentina)
 

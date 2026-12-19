@@ -1,5 +1,5 @@
-// Reseñas: Postgres cuando hay DATABASE_URL (producción en Vercel),
-// archivo JSON en desarrollo local y modo solo lectura si en Vercel falta configurar la base.
+// Reseñas: archivo JSON en desarrollo local y modo solo lectura si en Vercel falta configurar la base.
+// El sitio hoy enlaza a Google Maps, así que la API queda solo como respaldo sin base de datos.
 import { promises as fs } from 'node:fs';
 
 const NAME_MIN = 2;
@@ -25,18 +25,7 @@ export class StorageUnavailable extends Error {
   }
 }
 
-export function getDatabaseUrl() {
-  return (
-    process.env.DATABASE_URL ||
-    process.env.POSTGRES_URL ||
-    process.env.POSTGRES_PRISMA_URL ||
-    process.env.NEON_DATABASE_URL ||
-    ''
-  );
-}
-
 export function storageMode() {
-  if (getDatabaseUrl()) return 'postgres';
   if (process.env.VERCEL) return 'read-only';
   return 'file';
 }
@@ -72,64 +61,6 @@ function summarize(reviews) {
   return { total, average };
 }
 
-/* ----------------------------- Postgres ----------------------------- */
-
-let poolPromise = null;
-
-async function getPool() {
-  if (!poolPromise) {
-    poolPromise = (async () => {
-      const url = getDatabaseUrl();
-      const { default: pg } = await import('pg');
-      const isLocal = /@(localhost|127\.0\.0\.1)/.test(url);
-      const pool = new pg.Pool({
-        connectionString: url,
-        max: 1,
-        idleTimeoutMillis: 10000,
-        connectionTimeoutMillis: 8000,
-        ssl: isLocal || /sslmode=disable/.test(url) ? false : { rejectUnauthorized: false },
-      });
-      await ensureSchema(pool);
-      return pool;
-    })().catch((err) => {
-      poolPromise = null;
-      throw err;
-    });
-  }
-  return poolPromise;
-}
-
-async function ensureSchema(pool) {
-  await pool.query(`
-    CREATE TABLE IF NOT EXISTS site_reviews (
-      id SERIAL PRIMARY KEY,
-      name VARCHAR(40) NOT NULL,
-      rating SMALLINT NOT NULL CHECK (rating BETWEEN 1 AND 5),
-      comment VARCHAR(300) NOT NULL,
-      approved BOOLEAN NOT NULL DEFAULT TRUE,
-      created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
-    )
-  `);
-  for (const seed of SEED_REVIEWS) {
-    await pool.query(
-      `INSERT INTO site_reviews (name, rating, comment, approved, created_at)
-       SELECT $1, $2, $3, TRUE, $4
-       WHERE NOT EXISTS (SELECT 1 FROM site_reviews)`,
-      [seed.name, seed.rating, seed.comment, seed.createdAt],
-    );
-  }
-}
-
-function mapRow(row) {
-  return {
-    id: String(row.id),
-    name: row.name,
-    rating: Number(row.rating),
-    comment: row.comment,
-    createdAt: new Date(row.created_at).toISOString(),
-  };
-}
-
 /* ------------------------------- Archivo ------------------------------ */
 
 async function readFileReviews() {
@@ -154,29 +85,7 @@ function sortNewestFirst(reviews) {
 }
 
 export async function listReviews() {
-  const mode = storageMode();
-
-  if (mode === 'postgres') {
-    const pool = await getPool();
-    const { rows } = await pool.query(
-      `SELECT id, name, rating, comment, created_at
-       FROM site_reviews
-       WHERE approved = TRUE
-       ORDER BY created_at DESC, id DESC
-       LIMIT $1`,
-      [LIST_LIMIT],
-    );
-    const all = rows.map(mapRow);
-    const stats = await pool.query('SELECT COUNT(*)::int AS total, COALESCE(AVG(rating), 0) AS average FROM site_reviews WHERE approved = TRUE');
-    return {
-      reviews: all,
-      total: stats.rows[0].total,
-      average: Math.round(Number(stats.rows[0].average) * 10) / 10,
-      storage: 'postgres',
-    };
-  }
-
-  if (mode === 'file') {
+  if (storageMode() === 'file') {
     const reviews = sortNewestFirst(await readFileReviews()).slice(0, LIST_LIMIT);
     return { reviews, ...summarize(reviews), storage: 'file' };
   }
@@ -185,20 +94,7 @@ export async function listReviews() {
 }
 
 export async function addReview({ name, rating, comment }) {
-  const mode = storageMode();
-
-  if (mode === 'read-only') throw new StorageUnavailable();
-
-  if (mode === 'postgres') {
-    const pool = await getPool();
-    const { rows } = await pool.query(
-      `INSERT INTO site_reviews (name, rating, comment, approved)
-       VALUES ($1, $2, $3, TRUE)
-       RETURNING id, name, rating, comment, created_at`,
-      [name, rating, comment],
-    );
-    return mapRow(rows[0]);
-  }
+  if (storageMode() === 'read-only') throw new StorageUnavailable();
 
   const reviews = await readFileReviews();
   const review = {
