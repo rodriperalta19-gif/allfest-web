@@ -142,14 +142,14 @@
     return `
       <article class="product-card reveal h-full bg-light-surface-container-lowest rounded-md p-gutter-md shadow-sm border border-light-outline-variant flex flex-col justify-between gap-3 hover:border-light-primary" data-category="${escapeHtml(product.category || '')}">
         <div class="flex flex-col gap-gutter-sm">
-          <div class="media-hover h-40 bg-white">
-            <img src="${escapeHtml(product.image)}" alt="${escapeHtml(product.name)}" width="640" height="800" loading="lazy" decoding="async" class="w-full h-40 object-contain">
+          <div class="media-hover h-36 sm:h-40 bg-white">
+            <img src="${escapeHtml(product.image)}" alt="${escapeHtml(product.name)}" width="640" height="800" loading="lazy" decoding="async" class="w-full h-36 sm:h-40 object-contain">
             <div class="media-overlay">
               <span class="media-caption"><span class="material-symbols-outlined text-body-md" aria-hidden="true">shopping_bag</span> Ver en Alma Orders</span>
             </div>
           </div>
           <h3 class="font-body text-title-md text-light-on-surface line-clamp-2">${escapeHtml(product.name)}</h3>
-          <p class="font-body text-body-md text-light-on-surface-variant line-clamp-3">${escapeHtml(product.description)}</p>
+          <p class="font-body text-body-md text-light-on-surface-variant line-clamp-2 sm:line-clamp-3">${escapeHtml(product.description)}</p>
         </div>
         <footer>
           <a href="${escapeHtml(productUrl)}" target="_blank" rel="noopener noreferrer" aria-label="Pedir ${escapeHtml(product.name)} en Alma Orders" class="btn-shine w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2 rounded-full bg-light-primary text-light-on-primary font-body text-label-md hover:bg-light-primary-container transition-colors duration-state-change">
@@ -186,6 +186,7 @@
       grid.innerHTML = state.products.map(productCard).join('');
     }
     grid.setAttribute('aria-busy', 'false');
+    grid.scrollLeft = 0;
     observeReveals(grid);
   }
 

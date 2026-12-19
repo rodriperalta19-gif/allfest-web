@@ -533,12 +533,79 @@ body {
   transform: none;
 }
 
+/* ------------------- Catálogo en riel horizontal (móvil) ------------------- */
+
+.rail-hint {
+  animation: rail-hint-nudge 2.4s ease-in-out infinite;
+}
+@keyframes rail-hint-nudge {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  50% {
+    transform: translateX(-4px);
+  }
+}
+
+@media (max-width: 639px) {
+  .chip-rail {
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior-x: contain;
+    margin-left: -24px;
+    margin-right: -24px;
+    padding: 2px 24px 6px;
+  }
+  .chip-rail::-webkit-scrollbar {
+    display: none;
+  }
+  .chip-rail > button {
+    flex: 0 0 auto;
+    white-space: nowrap;
+  }
+
+  .product-rail {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: stretch;
+    gap: 14px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-snap-type: x mandatory;
+    scroll-padding-left: 24px;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior-x: contain;
+    margin-left: -24px;
+    margin-right: -24px;
+    padding: 6px 24px 16px;
+  }
+  .product-rail::-webkit-scrollbar {
+    display: none;
+  }
+  .product-rail > .product-card {
+    flex: 0 0 76%;
+    min-width: 0;
+    height: auto;
+    scroll-snap-align: start;
+  }
+  .product-rail > p {
+    flex: 1 0 100%;
+  }
+}
+
 /* ------------------- Accesibilidad: menos movimiento ------------------- */
 
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
   }
+  .rail-hint,
   .electric-frame::before,
   .electric-frame::after,
   .float-soft,

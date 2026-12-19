@@ -221,13 +221,16 @@
           </div>
 
           <!-- Category Filter Chips · se generan desde /api/products -->
-          <div id="category-tabs" class="flex flex-wrap items-center justify-center gap-gutter-sm" role="tablist" aria-label="Filtrar productos por categoría">
+          <div id="category-tabs" class="chip-rail flex flex-wrap items-center justify-center gap-gutter-sm" role="tablist" aria-label="Filtrar productos por categoría">
             <button type="button" data-category="all" aria-pressed="true" class="px-gutter-md py-2 rounded-full bg-light-primary text-light-on-primary font-body text-label-md cursor-pointer">Todos</button>
           </div>
 
           <!-- Grid · se genera desde /api/products -->
           <div id="catalog-status" class="sr-only" aria-live="polite">Cargando productos…</div>
-          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch" id="product-grid" aria-busy="true">
+          <p class="rail-hint sm:hidden -mb-3 text-center font-body text-label-md text-light-on-surface-variant">
+            Deslizá los productos hacia la izquierda <span aria-hidden="true">→</span>
+          </p>
+          <div class="product-rail grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch" id="product-grid" aria-busy="true">
             <div class="h-full bg-light-surface-container-lowest rounded-md p-gutter-md shadow-sm border border-light-outline-variant flex flex-col gap-gutter-md">
               <div class="skeleton h-44 w-full"></div>
               <div class="skeleton h-4 w-3/4"></div>
