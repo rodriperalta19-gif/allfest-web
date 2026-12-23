@@ -596,6 +596,31 @@ body {
   }
 }
 
+/* ------------------- Preguntas frecuentes (acordeón) ------------------- */
+
+.faq-item summary {
+  list-style: none;
+}
+.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+.faq-item summary::after {
+  content: '+';
+  font-family: 'Nunito Sans', sans-serif;
+  font-size: 22px;
+  line-height: 1;
+  font-weight: 600;
+  color: #b3000f;
+  flex-shrink: 0;
+  transition: transform 0.25s ease;
+}
+.faq-item[open] summary::after {
+  transform: rotate(45deg);
+}
+.faq-item summary:hover {
+  color: #b3000f;
+}
+
 /* ------------------- Accesibilidad: menos movimiento ------------------- */
 
 @media (prefers-reduced-motion: reduce) {
@@ -620,6 +645,9 @@ body {
   .hover-lift,
   .btn-lift,
   .review-submit {
+    transition: none;
+  }
+  .faq-item summary::after {
     transition: none;
   }
 }

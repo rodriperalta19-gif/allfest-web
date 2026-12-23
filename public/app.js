@@ -68,12 +68,12 @@
         if (event.key === 'Escape') setMenu(false);
       });
       window.addEventListener('resize', () => {
-        if (window.innerWidth >= 768) setMenu(false);
+        if (window.innerWidth >= 1024) setMenu(false);
       });
     }
 
     // Scrollspy: marca el link activo según la sección visible
-    const sections = ['inicio', 'catalogo', 'nosotros', 'rikitos', 'oferta', 'contacto']
+    const sections = ['inicio', 'catalogo', 'nosotros', 'mayoristas', 'rikitos', 'oferta', 'contacto', 'faq']
       .map((id) => document.getElementById(id))
       .filter(Boolean);
     if (!sections.length) return;

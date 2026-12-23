@@ -64,6 +64,50 @@
       "sameAs": ["https://www.instagram.com/allfest.ok/", "https://almaorders.com.ar/tienda/allfest"]
     }
   </script>
+  <!-- Preguntas frecuentes para Google -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Cómo hago mi pedido en All Fest?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Entrá a la tienda de All Fest en Alma Orders (almaorders.com.ar/tienda/allfest), armá tu carrito y completá la compra. Podés elegir envío a domicilio o retiro en el local. Consultas por WhatsApp al 260 466-1073." }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué traen los combos de All Fest?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Los combos incluyen las hamburguesas o los panchos, pan artesanal y un aderezo de 250 g a elección. Hay opciones de hamburguesas de 80 g, hamburguesas gigantes, panchos cortos y superpanchos." }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuánto demora la preparación del pedido?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Los pedidos se preparan en 10 a 25 minutos. Si es un pedido grande, se recomienda encargarlo con anticipación." }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuándo está abierto All Fest?",
+          "acceptedAnswer": { "@type": "Answer", "text": "De lunes a sábado, de 9:00 a 13:00 y de 16:45 a 21:00. Los domingos permanece cerrado." }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Dónde está All Fest?",
+          "acceptedAnswer": { "@type": "Answer", "text": "En Av. El Libertador 205, San Rafael, Mendoza." }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Atienden a colegios, clubes o eventos?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Sí. All Fest tiene precios especiales para colegios, clubes y colonias de vacaciones, y precios mayoristas para quienes venden comida de cocción rápida." }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Venden snacks Rikitos por cantidad?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Sí, All Fest es punto de venta de snacks Rikitos. Se puede consultar por precios por cantidad y por el precio especial en papas pay a granel x 5 kg." }
+        }
+      ]
+    }
+  </script>
   <!-- Google Analytics: mide las visitas al sitio -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-856J6MJ079"></script>
   <script>
@@ -89,7 +133,7 @@
           </span>
         </a>
 
-        <nav class="hidden md:flex items-center gap-gutter-xs lg:gap-gutter-sm" aria-label="Navegación principal">
+        <nav class="hidden lg:flex items-center gap-gutter-xs lg:gap-gutter-sm" aria-label="Navegación principal">
           <a href="#inicio" class="nav-link font-body text-label-lg is-active" data-nav>Inicio</a>
           <a href="#catalogo" class="nav-link font-body text-label-lg" data-nav>Combos</a>
           <a href="#nosotros" class="nav-link font-body text-label-lg" data-nav>Nosotros</a>
@@ -104,13 +148,13 @@
             <span class="sm:hidden text-label-md">Pedir</span>
             <span class="hidden sm:inline text-label-lg">Pedir en Alma Orders</span>
           </a>
-          <button type="button" id="menu-toggle" class="menu-toggle md:hidden" aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir menú de navegación">
+          <button type="button" id="menu-toggle" class="menu-toggle lg:hidden" aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir menú de navegación">
             <span class="knob"></span>
           </button>
         </div>
       </div>
 
-      <div id="mobile-menu" hidden class="md:hidden glass-panel border-t border-light-outline-variant">
+      <div id="mobile-menu" hidden class="lg:hidden glass-panel border-t border-light-outline-variant">
         <nav class="max-w-7xl mx-auto px-gutter-md py-gutter-md flex flex-col gap-1" aria-label="Navegación móvil">
           <a href="#inicio" class="mobile-nav-link font-body text-body-lg" data-nav>Inicio <span class="material-symbols-outlined text-title-md" aria-hidden="true">chevron_right</span></a>
           <a href="#catalogo" class="mobile-nav-link font-body text-body-lg" data-nav>Combos <span class="material-symbols-outlined text-title-md" aria-hidden="true">chevron_right</span></a>
@@ -393,30 +437,6 @@
           </div>
         </div>
 
-        <!-- Mayoristas, colegios y clubes -->
-        <div class="max-w-7xl mx-auto px-gutter-lg mt-gutter-xl reveal">
-          <div class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant shadow-sm p-gutter-lg flex flex-col md:flex-row md:items-center justify-between gap-gutter-lg">
-            <div class="flex items-start gap-gutter-md">
-              <div class="w-12 h-12 rounded-full bg-light-surface-container flex items-center justify-center shrink-0">
-                <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">storefront</span>
-              </div>
-              <div class="flex flex-col gap-gutter-xs">
-                <h3 class="font-headline text-headline-md text-light-on-surface">Mayoristas, colegios y clubes</h3>
-                <p class="font-body text-body-md text-light-on-surface-variant text-pretty">
-                  Consultá por precios mayoristas si vendés comida de cocción rápida. Contamos con productos de calidad, marcas reconocidas y panificados de elaboración propia.
-                </p>
-                <p class="font-body text-body-md text-light-on-surface-variant text-pretty">
-                  Precios especiales para colegios, clubes y colonias de vacaciones.
-                </p>
-              </div>
-            </div>
-            <a href="https://wa.me/5492604661073?text=Hola%20All%20Fest!%20Quiero%20consultar%20por%20precios%20mayoristas" target="_blank" rel="noopener noreferrer" class="btn-lift inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-light-primary text-light-on-primary font-body text-label-lg hover:bg-light-primary-container shrink-0">
-              <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
-              <span>Consultar por WhatsApp</span>
-            </a>
-          </div>
-        </div>
-
         <!-- Fotos del local -->
         <div class="max-w-7xl mx-auto px-gutter-lg mt-gutter-xl flex flex-col gap-gutter-lg">
           <div class="text-center flex flex-col items-center gap-gutter-sm reveal">
@@ -447,6 +467,63 @@
               <img src="/images/local/interior-estanteria.webp" alt="Estantería de snacks frente a la vidriera de All Fest" width="1000" height="1333" loading="lazy" decoding="async" class="w-full h-56 lg:h-64 object-cover">
               <figcaption class="absolute inset-x-0 bottom-0 bg-light-inverse-surface/85 text-light-inverse-on-surface px-3 py-1.5 font-body text-label-md">Estantería de snacks</figcaption>
             </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- Mayoristas e instituciones -->
+      <section id="mayoristas" class="py-12">
+        <div class="max-w-7xl mx-auto px-gutter-lg">
+          <div class="rounded-xl bg-light-inverse-surface text-light-inverse-on-surface p-gutter-lg md:p-gutter-xl shadow-md flex flex-col gap-gutter-xl reveal">
+            <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-sm max-w-2xl">
+                <span class="font-body text-label-lg text-brand-yellow">— Mayoristas e instituciones —</span>
+                <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-inverse-on-surface text-balance">Comprá al por mayor para tu negocio o evento</h2>
+                <p class="font-body text-body-md text-light-inverse-on-surface text-pretty">
+                  Consultá por precios mayoristas si vendés comida de cocción rápida. Contamos con productos de calidad, marcas reconocidas y panificados de elaboración propia.
+                </p>
+              </div>
+              <a href="https://wa.me/5492604661073?text=Hola%20All%20Fest!%20Quiero%20consultar%20por%20precios%20mayoristas" target="_blank" rel="noopener noreferrer" class="btn-lift inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-3.5 rounded-full bg-brand-yellow text-light-on-tertiary-container font-body text-label-lg hover:bg-light-surface-container-lowest shrink-0 shadow-sm">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+                <span>Consultar por WhatsApp</span>
+              </a>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg">
+              <div class="rounded-md bg-white/5 border border-light-outline/60 p-gutter-lg flex flex-col gap-gutter-sm">
+                <span class="material-symbols-outlined text-headline-md text-brand-yellow" aria-hidden="true">storefront</span>
+                <h3 class="font-body text-title-lg text-light-inverse-on-surface">Comercios y revendedores</h3>
+                <p class="font-body text-body-md text-light-inverse-on-surface text-pretty">Si vendés comida de cocción rápida, escribinos y te pasamos precios mayoristas según la cantidad.</p>
+              </div>
+              <div class="rounded-md bg-white/5 border border-light-outline/60 p-gutter-lg flex flex-col gap-gutter-sm">
+                <span class="material-symbols-outlined text-headline-md text-brand-yellow" aria-hidden="true">school</span>
+                <h3 class="font-body text-title-lg text-light-inverse-on-surface">Colegios, clubes y colonias</h3>
+                <p class="font-body text-body-md text-light-inverse-on-surface text-pretty">Precios especiales para colegios, clubes y colonias de vacaciones.</p>
+              </div>
+              <div class="rounded-md bg-white/5 border border-light-outline/60 p-gutter-lg flex flex-col gap-gutter-sm">
+                <span class="material-symbols-outlined text-headline-md text-brand-yellow" aria-hidden="true">bakery_dining</span>
+                <h3 class="font-body text-title-lg text-light-inverse-on-surface">Calidad y marcas reconocidas</h3>
+                <p class="font-body text-body-md text-light-inverse-on-surface text-pretty">Productos de calidad, marcas reconocidas y panificados de elaboración propia.</p>
+              </div>
+            </div>
+
+            <div class="flex flex-col gap-gutter-md">
+              <h3 class="font-headline text-title-lg text-brand-yellow">Cómo pedir</h3>
+              <ol class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md">
+                <li class="flex items-start gap-gutter-sm font-body text-body-md text-light-inverse-on-surface">
+                  <span class="w-7 h-7 rounded-full bg-brand-yellow text-light-on-tertiary-container font-body text-label-md font-bold flex items-center justify-center shrink-0">1</span>
+                  <span>Escribinos por WhatsApp con lo que necesitás.</span>
+                </li>
+                <li class="flex items-start gap-gutter-sm font-body text-body-md text-light-inverse-on-surface">
+                  <span class="w-7 h-7 rounded-full bg-brand-yellow text-light-on-tertiary-container font-body text-label-md font-bold flex items-center justify-center shrink-0">2</span>
+                  <span>Te pasamos los precios según la cantidad.</span>
+                </li>
+                <li class="flex items-start gap-gutter-sm font-body text-body-md text-light-inverse-on-surface">
+                  <span class="w-7 h-7 rounded-full bg-brand-yellow text-light-on-tertiary-container font-body text-label-md font-bold flex items-center justify-center shrink-0">3</span>
+                  <span>Confirmás y coordinás el retiro en Av. El Libertador 205.</span>
+                </li>
+              </ol>
+            </div>
           </div>
         </div>
       </section>
@@ -715,6 +792,66 @@
               </div>
               <span class="font-body text-label-lg text-light-primary">Abrir en Google Maps →</span>
             </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Preguntas frecuentes -->
+      <section id="faq" class="py-12">
+        <div class="max-w-4xl mx-auto px-gutter-lg flex flex-col gap-gutter-lg">
+          <div class="text-center flex flex-col items-center gap-gutter-sm reveal">
+            <span class="font-body text-label-lg text-light-primary">— Preguntas frecuentes —</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">Lo que solés preguntarnos</h2>
+          </div>
+          <div class="flex flex-col gap-gutter-sm reveal">
+            <details class="faq-item rounded-md bg-light-surface-container-lowest border border-light-outline-variant shadow-sm">
+              <summary class="flex items-center justify-between gap-gutter-md px-gutter-lg py-4 font-body text-title-md text-light-on-surface cursor-pointer">¿Cómo hago mi pedido?</summary>
+              <p class="px-gutter-lg pb-4 font-body text-body-md text-light-on-surface-variant text-pretty">
+                Entrá a nuestra tienda en <a href="https://almaorders.com.ar/tienda/allfest" target="_blank" rel="noopener noreferrer" class="font-semibold text-light-primary hover:underline">Alma Orders</a>, armá tu carrito y completá la compra. Podés elegir envío a domicilio o retiro en el local. Si tenés dudas, escribinos por WhatsApp al 260 466-1073.
+              </p>
+            </details>
+            <details class="faq-item rounded-md bg-light-surface-container-lowest border border-light-outline-variant shadow-sm">
+              <summary class="flex items-center justify-between gap-gutter-md px-gutter-lg py-4 font-body text-title-md text-light-on-surface cursor-pointer">¿Qué traen los combos?</summary>
+              <p class="px-gutter-lg pb-4 font-body text-body-md text-light-on-surface-variant text-pretty">
+                Los combos incluyen las hamburguesas o los panchos, pan artesanal y un aderezo de 250 g a elección. Hay opciones de hamburguesas de 80 g, hamburguesas gigantes, panchos cortos y superpanchos.
+              </p>
+            </details>
+            <details class="faq-item rounded-md bg-light-surface-container-lowest border border-light-outline-variant shadow-sm">
+              <summary class="flex items-center justify-between gap-gutter-md px-gutter-lg py-4 font-body text-title-md text-light-on-surface cursor-pointer">¿Cuánto demora la preparación?</summary>
+              <p class="px-gutter-lg pb-4 font-body text-body-md text-light-on-surface-variant text-pretty">
+                Los pedidos se preparan en 10 a 25 minutos. Si es un pedido grande, te recomendamos encargarlo con anticipación.
+              </p>
+            </details>
+            <details class="faq-item rounded-md bg-light-surface-container-lowest border border-light-outline-variant shadow-sm">
+              <summary class="flex items-center justify-between gap-gutter-md px-gutter-lg py-4 font-body text-title-md text-light-on-surface cursor-pointer">¿Cuándo están abiertos?</summary>
+              <p class="px-gutter-lg pb-4 font-body text-body-md text-light-on-surface-variant text-pretty">
+                De lunes a sábado, de 9:00 a 13:00 y de 16:45 a 21:00. Los domingos cerramos.
+              </p>
+            </details>
+            <details class="faq-item rounded-md bg-light-surface-container-lowest border border-light-outline-variant shadow-sm">
+              <summary class="flex items-center justify-between gap-gutter-md px-gutter-lg py-4 font-body text-title-md text-light-on-surface cursor-pointer">¿Dónde están y cómo llego?</summary>
+              <p class="px-gutter-lg pb-4 font-body text-body-md text-light-on-surface-variant text-pretty">
+                Estamos en Av. El Libertador 205, San Rafael, Mendoza. Podés abrir la ubicación en <a href="https://www.google.com/maps/place/All+Fest/@-34.6186757,-68.3335707,17z/data=!3m1!4b1!4m6!3m5!1s0x967907fe57f75ccf:0x2deef5a22240999e!8m2!3d-34.6186801!4d-68.3309958!16s%2Fg%2F11vwvljb7z?entry=ttu" target="_blank" rel="noopener noreferrer" class="font-semibold text-light-primary hover:underline">Google Maps</a>.
+              </p>
+            </details>
+            <details class="faq-item rounded-md bg-light-surface-container-lowest border border-light-outline-variant shadow-sm">
+              <summary class="flex items-center justify-between gap-gutter-md px-gutter-lg py-4 font-body text-title-md text-light-on-surface cursor-pointer">¿Atienden a colegios, clubes o eventos?</summary>
+              <p class="px-gutter-lg pb-4 font-body text-body-md text-light-on-surface-variant text-pretty">
+                Sí. Tenemos precios especiales para colegios, clubes y colonias de vacaciones, y precios mayoristas si vendés comida de cocción rápida. Mirá la sección <a href="#mayoristas" class="font-semibold text-light-primary hover:underline">Mayoristas</a> o escribinos por WhatsApp.
+              </p>
+            </details>
+            <details class="faq-item rounded-md bg-light-surface-container-lowest border border-light-outline-variant shadow-sm">
+              <summary class="flex items-center justify-between gap-gutter-md px-gutter-lg py-4 font-body text-title-md text-light-on-surface cursor-pointer">¿Venden snacks Rikitos por cantidad?</summary>
+              <p class="px-gutter-lg pb-4 font-body text-body-md text-light-on-surface-variant text-pretty">
+                Sí, somos punto de venta de snacks Rikitos. Consultá por precios por cantidad y por el precio especial en papas pay a granel x 5 kg. Mirá la sección <a href="#rikitos" class="font-semibold text-light-primary hover:underline">Rikitos</a>.
+              </p>
+            </details>
+            <details class="faq-item rounded-md bg-light-surface-container-lowest border border-light-outline-variant shadow-sm">
+              <summary class="flex items-center justify-between gap-gutter-md px-gutter-lg py-4 font-body text-title-md text-light-on-surface cursor-pointer">¿Cómo dejo mi opinión?</summary>
+              <p class="px-gutter-lg pb-4 font-body text-body-md text-light-on-surface-variant text-pretty">
+                Buscá All Fest en <a href="https://www.google.com/maps/place/All+Fest/@-34.6186757,-68.3335707,17z/data=!3m1!4b1!4m6!3m5!1s0x967907fe57f75ccf:0x2deef5a22240999e!8m2!3d-34.6186801!4d-68.3309958!16s%2Fg%2F11vwvljb7z?entry=ttu" target="_blank" rel="noopener noreferrer" class="font-semibold text-light-primary hover:underline">Google Maps</a> y tocá "Escribir una reseña". Tu opinión ayuda a que más gente nos conozca.
+              </p>
+            </details>
           </div>
         </div>
       </section>
