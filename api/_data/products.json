@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T01:49:22.390Z",
+  "updatedAt": "2026-12-23T14:19:29.314Z",
   "storeUrl": "https://almaorders.com.ar/tienda/allfest",
   "categories": [
     {
@@ -28,6 +28,63 @@
     }
   ],
   "products": [
+    {
+      "id": "93ac0f92-c7c0-4896-be70-c7aef7cb2a67",
+      "slug": "promo-30-superpanchos-con-pan-aderezo",
+      "name": "Promo 30 Superpanchos con Pan + Aderezo",
+      "description": "¡Una promo ideal para reuniones, cumpleaños o para compartir en familia! 🌭😋 Incluye: - 30 panchos cortos. - 30 panes. - 1 aderezo de 250 g. ¡Una…",
+      "price": 19900,
+      "originalPrice": null,
+      "discount": null,
+      "category": "panchos",
+      "categoryLabel": "Panchos",
+      "categories": [
+        "promos",
+        "panchos"
+      ],
+      "image": "/images/products/promo-30-superpanchos-con-pan-aderezo.webp",
+      "featured": false,
+      "offer": false,
+      "inStock": true
+    },
+    {
+      "id": "7f35db4b-989f-4732-a406-2263d4341248",
+      "slug": "promo-12-superpanchos",
+      "name": "Promo 12 Superpanchos",
+      "description": "12 superpanchos con pan artesanal propio y 1 aderezo de 250 g a elección.",
+      "price": 15000,
+      "originalPrice": null,
+      "discount": null,
+      "category": "panchos",
+      "categoryLabel": "Panchos",
+      "categories": [
+        "promos",
+        "panchos"
+      ],
+      "image": "/images/products/promo-12-superpanchos.webp",
+      "featured": true,
+      "offer": false,
+      "inStock": true
+    },
+    {
+      "id": "c13b7b90-b070-4d5e-bb09-90e7ed247612",
+      "slug": "promo-24-superpanchos-con-aderezo",
+      "name": "Promo 24 Superpanchos con Aderezo",
+      "description": "24 superpanchos con pan artesanal, acompañados de 1 aderezo de 250 gramos a elección. Una excelente opción para reuniones, cumpleaños y encuentros…",
+      "price": 29000,
+      "originalPrice": null,
+      "discount": null,
+      "category": "panchos",
+      "categoryLabel": "Panchos",
+      "categories": [
+        "promos",
+        "panchos"
+      ],
+      "image": "/images/products/promo-24-superpanchos-con-aderezo.webp",
+      "featured": false,
+      "offer": false,
+      "inStock": true
+    },
     {
       "id": "8618805e-900b-4f20-892e-04bd51b5145b",
       "slug": "promo-36-superpanchos",
@@ -67,43 +124,6 @@
       "inStock": true
     },
     {
-      "id": "8779899d-56f5-4eef-be16-28a0b85ff72d",
-      "slug": "combo-x12-superpanchos-papas",
-      "name": "Combo x12 Superpanchos + Papas",
-      "description": "12 superpanchos con pan artesanal, aderezo 250 g y 700 g de papas prefritas.",
-      "price": 20500,
-      "originalPrice": 23500,
-      "discount": 13,
-      "category": "panchos",
-      "categoryLabel": "Panchos",
-      "categories": [
-        "promos",
-        "panchos"
-      ],
-      "image": "/images/products/combo-x12-superpanchos-papas.webp",
-      "featured": true,
-      "offer": false,
-      "inStock": true
-    },
-    {
-      "id": "9b4bcdbb-b5d4-42e1-8241-23d051c3d223",
-      "slug": "papas-fritas-rikitos-x-1-kg",
-      "name": "Papas Fritas Rikitos x 1 kg",
-      "description": "Papas acanaladas súper crocantes en bolsa de 1 kg para picadas y eventos.",
-      "price": 13300,
-      "originalPrice": 15500,
-      "discount": 14,
-      "category": "snacks",
-      "categoryLabel": "Snacks Salados",
-      "categories": [
-        "snacks"
-      ],
-      "image": "/images/products/papas-fritas-rikitos-x-1-kg.webp",
-      "featured": true,
-      "offer": false,
-      "inStock": true
-    },
-    {
       "id": "468ec41f-defb-4003-9d7c-7276f2c75a3d",
       "slug": "combo-x12-burgers-gigantes",
       "name": "Combo x12 Burgers Gigantes",
@@ -123,21 +143,78 @@
       "inStock": true
     },
     {
-      "id": "7f35db4b-989f-4732-a406-2263d4341248",
-      "slug": "promo-12-superpanchos",
-      "name": "Promo 12 Superpanchos",
-      "description": "12 superpanchos con pan artesanal propio y 1 aderezo de 250 g a elección.",
-      "price": 15000,
-      "originalPrice": null,
-      "discount": null,
+      "id": "8779899d-56f5-4eef-be16-28a0b85ff72d",
+      "slug": "combo-x12-superpanchos-papas",
+      "name": "Combo x12 Superpanchos + Papas",
+      "description": "12 superpanchos con pan artesanal, aderezo 250 g y 700 g de papas prefritas.",
+      "price": 20500,
+      "originalPrice": 23500,
+      "discount": 13,
       "category": "panchos",
       "categoryLabel": "Panchos",
       "categories": [
         "promos",
         "panchos"
       ],
-      "image": "/images/products/promo-12-superpanchos.webp",
+      "image": "/images/products/combo-x12-superpanchos-papas.webp",
       "featured": true,
+      "offer": false,
+      "inStock": true
+    },
+    {
+      "id": "80397aeb-dd87-4a5e-8dc0-a550ec82d3e9",
+      "slug": "combo-x16-hamburguesas",
+      "name": "Combo x16 Hamburguesas",
+      "description": "Llevate 16 hamburguesas de 80 gramos cada una, con sus respectivos panes artesanales y 1 aderezo de 250 gramos. Una opción ideal para reuniones…",
+      "price": 25800,
+      "originalPrice": null,
+      "discount": null,
+      "category": "burgers",
+      "categoryLabel": "Burger",
+      "categories": [
+        "promos",
+        "burgers"
+      ],
+      "image": "/images/products/combo-x16-hamburguesas.webp",
+      "featured": false,
+      "offer": false,
+      "inStock": true
+    },
+    {
+      "id": "e2034f4f-6ac9-42d0-8c62-94acfdfbabb1",
+      "slug": "combo-x12-hamburguesas",
+      "name": "Combo x12 Hamburguesas",
+      "description": "Disfrutá de 12 deliciosas hamburguesas de 80 gramos cada una, acompañadas de 12 panes artesanales y 1 aderezo de 250 gramos para darle el toque…",
+      "price": 19500,
+      "originalPrice": null,
+      "discount": null,
+      "category": "burgers",
+      "categoryLabel": "Burger",
+      "categories": [
+        "promos",
+        "burgers"
+      ],
+      "image": "/images/products/combo-x12-hamburguesas.webp",
+      "featured": false,
+      "offer": false,
+      "inStock": true
+    },
+    {
+      "id": "d26a425f-48e2-4619-a46b-a0bded6d57b3",
+      "slug": "promo-10-paty-cancha-xl-con-pan-maxi-artesanal",
+      "name": "Promo 10 Paty Cancha XL con Pan Maxi Artesanal",
+      "description": "Ideal para compartir y disfrutar! 🍔🔥 Incluye: - 10 hamburguesas Paty Cancha de 125 g cada una. - 10 panes maxi artesanales. - 1 aderezo de 250 g…",
+      "price": 36000,
+      "originalPrice": null,
+      "discount": null,
+      "category": "burgers",
+      "categoryLabel": "Burger",
+      "categories": [
+        "promos",
+        "burgers"
+      ],
+      "image": "/images/products/promo-10-paty-cancha-xl-con-pan-maxi-artesanal.webp",
+      "featured": false,
       "offer": false,
       "inStock": true
     },
@@ -174,6 +251,24 @@
         "snacks"
       ],
       "image": "/images/products/nuggets-x-1-5-kg.webp",
+      "featured": true,
+      "offer": false,
+      "inStock": true
+    },
+    {
+      "id": "9b4bcdbb-b5d4-42e1-8241-23d051c3d223",
+      "slug": "papas-fritas-rikitos-x-1-kg",
+      "name": "Papas Fritas Rikitos x 1 kg",
+      "description": "Papas acanaladas súper crocantes en bolsa de 1 kg para picadas y eventos.",
+      "price": 13300,
+      "originalPrice": 15500,
+      "discount": 14,
+      "category": "snacks",
+      "categoryLabel": "Snacks Salados",
+      "categories": [
+        "snacks"
+      ],
+      "image": "/images/products/papas-fritas-rikitos-x-1-kg.webp",
       "featured": true,
       "offer": false,
       "inStock": true
@@ -395,25 +490,6 @@
       "inStock": true
     },
     {
-      "id": "c13b7b90-b070-4d5e-bb09-90e7ed247612",
-      "slug": "promo-24-superpanchos-con-aderezo",
-      "name": "Promo 24 Superpanchos con Aderezo",
-      "description": "24 superpanchos con pan artesanal, acompañados de 1 aderezo de 250 gramos a elección. Una excelente opción para reuniones, cumpleaños y encuentros…",
-      "price": 29000,
-      "originalPrice": null,
-      "discount": null,
-      "category": "panchos",
-      "categoryLabel": "Panchos",
-      "categories": [
-        "promos",
-        "panchos"
-      ],
-      "image": "/images/products/promo-24-superpanchos-con-aderezo.webp",
-      "featured": false,
-      "offer": false,
-      "inStock": true
-    },
-    {
       "id": "1b49205d-87fd-40c0-9a78-93748551c3fe",
       "slug": "mani-crocante-saborizado-rikitos-x-1-kg",
       "name": "Maní Crocante Saborizado Rikitos x 1 kg",
@@ -445,25 +521,6 @@
         "aderezos"
       ],
       "image": "/images/products/salsa-sabor-queso-cheddar-benidorm-x-500-g.webp",
-      "featured": false,
-      "offer": false,
-      "inStock": true
-    },
-    {
-      "id": "e2034f4f-6ac9-42d0-8c62-94acfdfbabb1",
-      "slug": "combo-x12-hamburguesas",
-      "name": "Combo x12 Hamburguesas",
-      "description": "Disfrutá de 12 deliciosas hamburguesas de 80 gramos cada una, acompañadas de 12 panes artesanales y 1 aderezo de 250 gramos para darle el toque…",
-      "price": 19500,
-      "originalPrice": null,
-      "discount": null,
-      "category": "burgers",
-      "categoryLabel": "Burger",
-      "categories": [
-        "promos",
-        "burgers"
-      ],
-      "image": "/images/products/combo-x12-hamburguesas.webp",
       "featured": false,
       "offer": false,
       "inStock": true
@@ -523,25 +580,6 @@
       "inStock": true
     },
     {
-      "id": "d26a425f-48e2-4619-a46b-a0bded6d57b3",
-      "slug": "promo-10-paty-cancha-xl-con-pan-maxi-artesanal",
-      "name": "Promo 10 Paty Cancha XL con Pan Maxi Artesanal",
-      "description": "Ideal para compartir y disfrutar! 🍔🔥 Incluye: - 10 hamburguesas Paty Cancha de 125 g cada una. - 10 panes maxi artesanales. - 1 aderezo de 250 g…",
-      "price": 36000,
-      "originalPrice": null,
-      "discount": null,
-      "category": "burgers",
-      "categoryLabel": "Burger",
-      "categories": [
-        "promos",
-        "burgers"
-      ],
-      "image": "/images/products/promo-10-paty-cancha-xl-con-pan-maxi-artesanal.webp",
-      "featured": false,
-      "offer": false,
-      "inStock": true
-    },
-    {
       "id": "12202a23-07ae-428e-adc7-a292044f842a",
       "slug": "salsa-sabor-queso-roquefort-benidorm-x-500-g",
       "name": "Salsa Sabor Queso Roquefort Benidorm x 500 g",
@@ -555,25 +593,6 @@
         "aderezos"
       ],
       "image": "/images/products/salsa-sabor-queso-roquefort-benidorm-x-500-g.webp",
-      "featured": false,
-      "offer": false,
-      "inStock": true
-    },
-    {
-      "id": "80397aeb-dd87-4a5e-8dc0-a550ec82d3e9",
-      "slug": "combo-x16-hamburguesas",
-      "name": "Combo x16 Hamburguesas",
-      "description": "Llevate 16 hamburguesas de 80 gramos cada una, con sus respectivos panes artesanales y 1 aderezo de 250 gramos. Una opción ideal para reuniones…",
-      "price": 25800,
-      "originalPrice": null,
-      "discount": null,
-      "category": "burgers",
-      "categoryLabel": "Burger",
-      "categories": [
-        "promos",
-        "burgers"
-      ],
-      "image": "/images/products/combo-x16-hamburguesas.webp",
       "featured": false,
       "offer": false,
       "inStock": true
@@ -628,25 +647,6 @@
         "aderezos"
       ],
       "image": "/images/products/salsa-aji-picante-benidorm-x-500-g.webp",
-      "featured": false,
-      "offer": false,
-      "inStock": true
-    },
-    {
-      "id": "93ac0f92-c7c0-4896-be70-c7aef7cb2a67",
-      "slug": "promo-30-superpanchos-con-pan-aderezo",
-      "name": "Promo 30 Superpanchos con Pan + Aderezo",
-      "description": "¡Una promo ideal para reuniones, cumpleaños o para compartir en familia! 🌭😋 Incluye: - 30 panchos cortos. - 30 panes. - 1 aderezo de 250 g. ¡Una…",
-      "price": 19900,
-      "originalPrice": null,
-      "discount": null,
-      "category": "panchos",
-      "categoryLabel": "Panchos",
-      "categories": [
-        "promos",
-        "panchos"
-      ],
-      "image": "/images/products/promo-30-superpanchos-con-pan-aderezo.webp",
       "featured": false,
       "offer": false,
       "inStock": true

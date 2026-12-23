@@ -73,7 +73,7 @@
     }
 
     // Scrollspy: marca el link activo según la sección visible
-    const sections = ['inicio', 'catalogo', 'nosotros', 'oferta', 'contacto']
+    const sections = ['inicio', 'catalogo', 'nosotros', 'rikitos', 'oferta', 'contacto']
       .map((id) => document.getElementById(id))
       .filter(Boolean);
     if (!sections.length) return;
