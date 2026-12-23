@@ -203,9 +203,6 @@ body {
   filter: blur(20px);
   opacity: 0.55;
 }
-.electric-frame--soft::before {
-  opacity: 0.4;
-}
 @keyframes electric-spin {
   to {
     --electric-angle: 360deg;

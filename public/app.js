@@ -152,7 +152,7 @@
           <p class="font-body text-body-md text-light-on-surface-variant line-clamp-2 sm:line-clamp-3">${escapeHtml(product.description)}</p>
         </div>
         <footer>
-          <a href="${escapeHtml(productUrl)}" target="_blank" rel="noopener noreferrer" aria-label="Pedir ${escapeHtml(product.name)} en Alma Orders" class="btn-shine w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2 rounded-full bg-light-primary text-light-on-primary font-body text-label-md hover:bg-light-primary-container transition-colors duration-state-change">
+          <a href="${escapeHtml(productUrl)}" target="_blank" rel="noopener noreferrer" aria-label="Pedir ${escapeHtml(product.name)} en Alma Orders" class="btn-lift w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2 rounded-full bg-light-primary text-light-on-primary font-body text-label-md hover:bg-light-primary-container transition-colors duration-state-change">
             <span>Pedir en</span>
             <span class="inline-flex items-center px-2 py-1 rounded-full bg-white shadow-sm">
               <img src="/images/alma-orders.png" alt="Alma Orders" width="90" height="24" loading="lazy" class="h-4 w-auto object-contain">
